@@ -1,0 +1,59 @@
+# Emoji decoder: genre|emoji clue|correct|wrong|wrong|wrong
+mov|🦁👑|The Lion King|Madagascar|The Jungle Book|Tarzan
+mov|🚢🧊💔|Titanic|The Poseidon Adventure|Jaws|Life of Pi
+mov|🦖🏝️🚙|Jurassic Park|King Kong|Godzilla|The Land Before Time
+mov|👻🚫|Ghostbusters|Casper|Beetlejuice|Poltergeist
+mov|🧙‍♂️💍🌋|The Lord of the Rings|Harry Potter|The Wizard of Oz|Willow
+mov|🐠🔍|Finding Nemo|The Little Mermaid|Shark Tale|Moana
+mov|🍫🏭🎫|Charlie and the Chocolate Factory|Willy's Candy Shop|Chocolat|Matilda
+mov|👽🚲🌕|E.T. the Extra-Terrestrial|Close Encounters|Men in Black|Independence Day
+mov|🦈🌊🚤|Jaws|The Meg|Finding Nemo|Free Willy
+mov|👸❄️⛄|Frozen|Snow White|Cinderella|Brave
+mov|🏠🎈👴|Up|Coco|Big|Mary Poppins
+mov|🤖🌱🌍|WALL-E|Big Hero 6|The Iron Giant|Robots
+mov|⏰🚗⚡|Back to the Future|Cars|Fast & Furious|The Time Machine
+mov|🕷️🧑‍🎓|Spider-Man|Ant-Man|Iron Man|The Fly
+mov|🧸🤠🚀|Toy Story|Cars|Monsters, Inc.|The Incredibles
+mov|🐀👨‍🍳🇫🇷|Ratatouille|Chef|Julie & Julia|Hugo
+mov|💀🎸🌼|Coco|The Book of Life|Corpse Bride|Soul
+mov|🦍🏙️✈️|King Kong|Rampage|Godzilla|Planet of the Apes
+mov|🥊🇺🇸🏃|Rocky|Creed|Raging Bull|Million Dollar Baby
+mov|👨‍✈️✈️🏃|Catch Me If You Can|Top Gun|Airplane!|Con Air
+mus|🐯👁️|Eye of the Tiger|Hungry Like the Wolf|Cat Scratch Fever|Black Cat
+mus|💜☔|Purple Rain|November Rain|Purple Haze|Raindrops Keep Fallin' on My Head
+mus|🎸🏨🌴|Hotel California|Heartbreak Hotel|California Dreamin'|Margaritaville
+mus|🧱🧱👦|Another Brick in the Wall|Brick House|We Built This City|School's Out
+mus|☀️⬆️👋|Here Comes the Sun|Walking on Sunshine|Good Day Sunshine|Sunny
+mus|🚀👨|Rocket Man|Space Oddity|Spaceman|Major Tom
+mus|👩🌌💎|Lucy in the Sky with Diamonds|Diamonds Are Forever|Starman|Shine On You Crazy Diamond
+mus|☔🎤💃|Singin' in the Rain|Dancing Queen|Purple Rain|Here Comes the Rain Again
+mus|🔥➕🌧️|Fire and Rain|Ring of Fire|Light My Fire|November Rain
+mus|🍬🔄|Sugar, Sugar|Pour Some Sugar on Me|Candy Shop|Brown Sugar
+mus|👟🦶💃|Footloose|Dancing Queen|Blue Suede Shoes|Boot Scootin' Boogie
+tv|👨‍🔬🧪🚐|Breaking Bad|Better Call Saul|Ozark|Weeds
+tv|🧟🚶|The Walking Dead|Zombieland|Fear Street|Z Nation
+tv|🐉👑🗡️|Game of Thrones|The Witcher|Vikings|Merlin
+tv|☕🛋️👫|Friends|Seinfeld|Cheers|Frasier
+tv|🏢📎👔|The Office|Parks and Recreation|Mad Men|Silicon Valley
+tv|🍔👨‍👩‍👧‍👦|Bob's Burgers|The Simpsons|Family Guy|King of the Hill
+tv|🟡👨‍👩‍👧‍👦🍩|The Simpsons|Futurama|Family Guy|American Dad
+tv|🧽🍍|SpongeBob SquarePants|The Little Mermaid|Rugrats|Fairly OddParents
+tv|🦑🎮💰|Squid Game|The Hunger Games|Black Mirror|Alice in Borderland
+tv|🔦👦🚲🙃|Stranger Things|The Goonies|Super 8|It
+pop|🍕🐢🥷|Teenage Mutant Ninja Turtles|Power Rangers|Kung Fu Panda|Ninja Warrior
+pop|🧱⛏️🐷|Minecraft|Roblox|Angry Birds|Lego
+pop|🍄👨‍🔧👸|Super Mario Bros.|The Legend of Zelda|Donkey Kong|Kirby
+pop|👻🟡🍒|Pac-Man|Space Invaders|Ms. Pac-Man|Galaga
+pop|🦔💨💍|Sonic the Hedgehog|Crash Bandicoot|Spyro|Rayman
+pop|🐦😠🐷|Angry Birds|Flappy Bird|Minecraft|Peppa Pig
+food|🌭🧅🌶️|Coney dog|Corn dog|Pigs in a blanket|Chili fries
+food|🍓🍰|Strawberry shortcake|Cheesecake|Tiramisu|Black Forest cake
+food|🥜🧈🍇🍞|Peanut butter and jelly|Grilled cheese|French toast|Club sandwich
+food|🍦🍌|Banana split|Banana bread|Bananas Foster|Smoothie
+food|🐝🦵🍸|Bee's Knees|Honey Badger|Bumblebee Martini|Busy Bee
+food|🍍🥥🍹|Piña colada|Mai tai|Hurricane|Daiquiri
+food|🌅🍹|Tequila Sunrise|Sex on the Beach|Bahama Mama|Blue Hawaiian
+food|🧀🍔|Cheeseburger|Patty melt|Grilled cheese|Quesadilla
+food|🍝🍅🧄|Spaghetti marinara|Lasagna|Pizza|Minestrone
+food|🌽🐶|Corn dog|Chili dog|Tamale|Corn fritter
+food|🔥🍗|Hot wings|Chicken salad|Rotisserie chicken|Chicken pot pie

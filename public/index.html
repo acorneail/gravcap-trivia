@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GravCap Trivia · Screens</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/css/trivia.css">
+<link rel="stylesheet" href="/css/brand.css">
+</head>
+<body class="launch">
+<div class="launch-wrap">
+  <header><img src="/assets/gravcap-logo.webp" alt="GravCap Brewing"><div><h1>GravCap Trivia</h1><p style="margin:4px 0 0;color:var(--stone-300)">Open a TV screen on each TV's browser. Guests join by scanning the QR code on the TV.</p></div></header>
+  <h3>TV screens</h3>
+  <div class="launch-grid" id="tvs"></div>
+  <h3>Staff</h3>
+  <div class="launch-grid" id="hosts"></div>
+</div>
+<script type="module">
+  const r = await fetch("/api/rooms").then((x) => x.json());
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  document.getElementById("tvs").innerHTML = r.rooms.map((x) => `<a href="/tv?room=${x.id}"><div class="card"><b>📺 ${esc(x.name)}</b><span>${x.kind === "bar" ? "Always-on bar trivia. Open on one or both bar TVs." : x.booking ? `${esc(x.booking.guest_name)} · ${esc(x.booking.occasion || "")} (sample booking)` : "No booking right now"}</span></div></a>`).join("");
+  document.getElementById("hosts").innerHTML = r.rooms.filter((x) => x.kind === "room").map((x) => `<a href="/play?room=${x.id}&host=1"><div class="card"><b>🎙️ Host ${esc(x.name)}</b><span>Run a room game from your phone (host PIN)</span></div></a>`).join("");
+</script>
+</body>
+</html>

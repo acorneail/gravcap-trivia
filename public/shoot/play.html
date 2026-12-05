@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#13241a">
+<title>GravCap Fair Shot</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/shoot/manifest.json">
+<link rel="stylesheet" href="/shoot/play.css">
+</head>
+<body>
+<div id="ui" class="ui"></div>
+<div id="hud" class="hidden">
+  <div class="htop">
+    <img src="/assets/gravcap-logo.png" alt="">
+    <div class="brand"><b>GravCap <em>Fair Shot</em></b><span>The Midway</span></div>
+    <div class="live"><i></i> Live</div>
+  </div>
+  <div class="player">
+    <div class="face" id="pFace"></div>
+    <div class="meta"><div class="who" id="pName">You</div><div class="mychip" id="pChip"><s></s> Your color</div></div>
+    <div class="scorebox"><em>Score</em><b id="pScore">0</b><span id="pStreak"></span></div>
+  </div>
+  <div class="scenebar">
+    <div class="sl" id="scLabel">Scene 1 of 6 · Tap Wall</div>
+    <div class="pips" id="pips"></div>
+    <div class="sctime" id="scTime">10s</div>
+  </div>
+  <div class="view" id="view"><canvas id="sight" width="720" height="520"></canvas>
+    <div class="hitfx hidden" id="hitfx"></div>
+    <div class="hint" id="hint">Tilt or drag to aim</div>
+  </div>
+  <p class="aimline">Phone is the shooter · <b>point it at the TV</b></p>
+  <button type="button" class="fire" id="fire"><span>FIRE</span><em>Tap to shoot</em></button>
+  <p class="subhint">Hit flashes on the bar TV</p>
+</div>
+<div id="toast" class="toast hidden"></div>
+<input type="file" id="cam" accept="image/*" capture="user" hidden>
+<script type="module" src="/shoot/play.js"></script>
+</body>
+</html>

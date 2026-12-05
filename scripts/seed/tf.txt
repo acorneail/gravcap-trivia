@@ -1,0 +1,75 @@
+# True/false: genre|T or F|statement|short explanation shown on reveal
+spo|T|A regulation basketball hoop is 10 feet off the floor.|Same height in the NBA, college and high school.
+nat|F|Goldfish only have a three-second memory.|Studies show goldfish can remember things for months.
+sci|F|Lightning never strikes the same place twice.|Tall buildings get hit many times a year.
+sci|T|Venus is the hottest planet in our solar system.|Its thick atmosphere traps heat, so it beats Mercury.
+geo|F|The Great Wall of China is easy to see from space with the naked eye.|Astronauts say it's too narrow to spot unaided.
+nat|T|A group of flamingos is called a flamboyance.|Fitting, right?
+sci|T|Botanically speaking, bananas are berries.|Strawberries, oddly, are not.
+sci|F|Botanically speaking, strawberries are berries.|Their seeds are on the outside, so botanists don't count them.
+geo|T|Russia spans 11 time zones.|More than any other country's mainland.
+geo|F|Sydney is the capital of Australia.|It's Canberra.
+food|T|Peanuts are legumes, not true nuts.|They grow underground like peas and beans.
+food|F|White chocolate contains cocoa solids.|It's made from cocoa butter, sugar and milk.
+beer|T|Hops are in the same plant family as cannabis.|Both belong to the Cannabaceae family.
+beer|F|Ale yeast and lager yeast are the same species.|Lager yeast is a different species (Saccharomyces pastorianus).
+beer|T|Guinness is brewed at St. James's Gate in Dublin.|It's been brewed there since 1759.
+beer|F|A darker beer always has more alcohol.|Color comes from roasted malt, not strength.
+beer|T|Root beer was traditionally flavored with sassafras root.|Most modern root beer uses artificial flavoring.
+beer|T|Workers who built the Egyptian pyramids were given beer as part of their rations.|Beer was an everyday staple in ancient Egypt.
+beer|F|Lagers are always light in color.|Dark lagers like dunkel and schwarzbier exist.
+beer|T|IBU stands for International Bitterness Units.|It measures bitterness from hops.
+mov|T|The Wizard of Oz was released in 1939.|Same year as Gone with the Wind.
+mov|F|Walt Disney was the original voice of Donald Duck.|That was Clarence Nash. Walt voiced Mickey.
+mov|T|Walt Disney was the original voice of Mickey Mouse.|He voiced Mickey from 1928 into the 1940s.
+mov|F|Darth Vader says "Luke, I am your father."|The actual line is "No, I am your father."
+mov|T|Toy Story was the first fully computer-animated feature film.|Pixar released it in 1995.
+mus|T|The Beatles came from Liverpool.|All four grew up there.
+mus|F|Elvis Presley wrote most of his own hit songs.|He mostly recorded songs written by others.
+mus|T|Mozart was composing music by the age of five.|He started very young.
+tv|T|The Simpsons is the longest-running American animated series.|It has aired since 1989.
+tv|F|Friends was set in Los Angeles.|It was set in New York City.
+tv|T|Seinfeld was famously called "a show about nothing."|The characters even pitch that idea in the show.
+spo|T|Golf balls have dimples to help them fly farther.|Dimples reduce drag.
+spo|F|Olympic gold medals are made of solid gold.|They're mostly silver, plated with gold.
+spo|T|A baseball game in MLB normally has nine innings.|Extra innings settle ties.
+spo|F|An NFL field goal is worth 2 points.|It's 3 points. A safety is 2.
+his|T|Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.|The pyramid was already ancient in her day.
+his|F|Vikings wore horned helmets in battle.|There's no evidence for it; that look came from 1800s costumes.
+his|T|Oxford University is older than the Aztec capital of Tenochtitlan.|Teaching at Oxford dates back to the 1090s; Tenochtitlan was founded in 1325.
+his|F|Napoleon was unusually short for his time.|He was about average height for a Frenchman of his era.
+nat|T|Octopuses have blue blood.|Their blood uses copper to carry oxygen.
+nat|F|Bats are blind.|All bats can see, and many see well.
+nat|T|Koalas can sleep up to 20 hours a day.|Their eucalyptus diet gives them little energy.
+nat|F|Ostriches bury their heads in the sand when scared.|They lie low; they don't bury their heads.
+nat|T|A shrimp's heart is in its head.|It sits in the head region, behind the eyes.
+sci|T|Sound travels faster in water than in air.|About four times faster.
+sci|F|Humans only use 10% of their brains.|Brain scans show activity all over.
+sci|T|Diamonds are made of carbon.|The same element as pencil graphite.
+sci|F|Mount Everest is the tallest mountain on Earth measured from base to peak.|Mauna Kea is taller base-to-peak; Everest is highest above sea level.
+geo|T|Canada has more lakes than any other country.|Estimates put it well over two million lakes.
+geo|T|Africa is the second-largest continent by area.|Asia is the largest.
+pop|T|Mario was originally called "Jumpman."|That was his name in the 1981 Donkey Kong arcade game.
+pop|F|The Monopoly man wears a monocle.|He never did. Lots of people remember it wrong.
+pop|T|Pikachu is an Electric-type Pokémon.|It shocks with its cheeks.
+lit|T|Dr. Seuss wrote Green Eggs and Ham on a bet that he couldn't use only 50 different words.|He used exactly 50.
+lit|F|In Mary Shelley's novel, Frankenstein is the monster's name.|Victor Frankenstein is the scientist who makes it.
+food|T|Honey can stay edible for a very long time if sealed.|Edible honey has been found in ancient Egyptian tombs.
+food|F|Fortune cookies were invented in China.|They're traced to Japanese immigrants in California.
+food|T|Carrots were not originally orange.|Early cultivated carrots were purple or yellow.
+loc|T|Oxford, Michigan is in Oakland County.|North Oakland County, on M-24.
+loc|T|Michigan has more lighthouses than any other U.S. state.|More than 120 of them.
+loc|F|The Mackinac Bridge connects Detroit and Windsor.|That's the Ambassador Bridge. The Mackinac Bridge links the two peninsulas.
+loc|F|Michigan touches all five Great Lakes.|It touches four. Not Lake Ontario.
+loc|T|The Detroit Zoo is in Royal Oak.|It sits in Royal Oak, in Oakland County.
+loc|T|Michigan's Upper Peninsula borders Wisconsin.|The U.P. shares a land border with Wisconsin.
+loc|T|Detroit was Michigan's first state capital.|The capital moved to Lansing in 1847.
+loc|F|Lansing has been Michigan's capital since statehood.|Detroit was the capital until 1847.
+loc|T|The Pistons franchise started in Fort Wayne, Indiana.|They moved to Detroit in 1957.
+loc|T|The Pontiac Silverdome hosted matches in the 1994 FIFA World Cup.|It was the first World Cup played indoors.
+loc|T|Isle Royale National Park is in Lake Superior.|It's one of the least visited national parks.
+loc|T|Grand Rapids is Michigan's second-largest city.|Detroit is first.
+loc|T|Michigan was the 26th state to join the Union.|It joined in 1837.
+loc|F|The Detroit Red Wings play in the NBA.|They're an NHL hockey team.
+loc|T|Pontiac is the county seat of Oakland County.|The county government campus is there.
+loc|F|The Mackinac Bridge opened in 1977.|It opened in 1957.

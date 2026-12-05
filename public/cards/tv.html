@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GravCap Card Night · TV</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/cards/tv.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <header class="tv-top">
+    <img src="/assets/gravcap-logo.png" alt="GravCap Brewing">
+    <div class="tv-brand"><b>GravCap <em id="gname">Card Night</em></b><span id="where">Oxford · The Gravel Capital · Event night</span></div>
+    <div class="live-pill" id="pill"><i></i> <span>Live</span></div>
+    <div class="dealer dealer-top" id="dogTop">
+      <div class="dealer-frame" data-dog-frame="top"></div>
+      <div class="dealer-cap">Dealer</div>
+    </div>
+    <div class="tv-scan"><b id="scanB">Scan the code to play · no app needed</b><span id="scanS">Your cards stay on your phone</span></div>
+    <div class="tv-round"><b id="rndB">Card Night</b><span id="rndS">House or booked</span></div>
+    <div class="lap-badge"><svg viewBox="0 0 96 96"><circle class="bg" cx="48" cy="48" r="40"/><circle class="fg" id="arc" cx="48" cy="48" r="40" style="stroke-dashoffset:251.2"/></svg>
+      <div class="lbl"><strong id="clkTxt">–</strong><em id="clkLbl">Clock</em></div></div>
+  </header>
+  <div class="play" id="play"></div>
+  <aside class="side" id="side">
+    <div class="panel standings"><h3><span id="stTitle">Players</span> <small id="stSub">free play</small></h3><div id="rows"></div></div>
+    <div class="panel join">
+      <div class="qrframe"><div class="qr-pad"><img id="qr" alt="Scan to play"></div><p id="qrP">Scan to play<em>No app needed</em></p></div>
+      <div class="next"><div class="kicker" id="nextK">Card Night</div><div class="clock" id="nextC">–<small id="nextS"></small></div><div class="spots" id="spots">Free play chips only</div></div>
+    </div>
+  </aside>
+  <div class="dealer dealer-final hidden" id="dogFinal">
+    <div class="dealer-frame" data-dog-frame="final"></div>
+    <div class="dealer-cap">Dealer</div>
+  </div>
+  <div class="dealer dealer-idle-pos hidden" id="dogIdle">
+    <div class="dealer-frame" data-dog-frame="idle"></div>
+    <div class="dealer-cap">Dealer</div>
+  </div>
+  <div id="dogHold" hidden></div>
+  <div class="moment hidden" id="moment"></div>
+  <div class="paused hidden" id="paused"><b>Paused</b><span>Staff paused Card Night · the clocks are stopped</span></div>
+  <footer class="ticker"><div class="mark">Coming up</div><div class="items" id="ticker">GravCap Card Night<i></i>Free play only — no real-money bets or buy-ins<i></i>Gravel chips have no cash value<i></i>The Pit Boss button is the dealer button</div></footer>
+  <div class="conn hidden" id="conn">Reconnecting…</div>
+</div>
+<button type="button" id="sndGate" class="tv-snd" hidden>
+  <b>Click to start sound</b>
+  <span>Click anywhere on this screen once. The dealer talks on this TV.</span>
+</button>
+<script type="module" src="/cards/tv.js"></script>
+</body>
+</html>

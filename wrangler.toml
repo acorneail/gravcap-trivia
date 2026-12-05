@@ -1,0 +1,94 @@
+name = "gravcap-trivia"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+html_handling = "drop-trailing-slash"
+run_worker_first = ["/api/*", "/ws/*", "/saloon/clips/*", "/cards/clips/*"]
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "GameRoom"
+
+[[durable_objects.bindings]]
+name = "KARTS"
+class_name = "KartRoom"
+
+[[durable_objects.bindings]]
+name = "BOWLS"
+class_name = "BowlRoom"
+
+[[durable_objects.bindings]]
+name = "SHOOTS"
+class_name = "ShootRoom"
+
+[[durable_objects.bindings]]
+name = "SALOONS"
+class_name = "SaloonRoom"
+
+[[durable_objects.bindings]]
+name = "FELTS"
+class_name = "FeltRoom"
+
+[[durable_objects.bindings]]
+name = "CARDS"
+class_name = "CardRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GameRoom"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["KartRoom"]
+
+[[migrations]]
+tag = "v3"
+new_sqlite_classes = ["BowlRoom"]
+
+[[migrations]]
+tag = "v4"
+new_sqlite_classes = ["ShootRoom"]
+
+[[migrations]]
+tag = "v5"
+new_sqlite_classes = ["SaloonRoom"]
+
+[[migrations]]
+tag = "v6"
+new_sqlite_classes = ["FeltRoom"]
+
+[[migrations]]
+tag = "v7"
+new_sqlite_classes = ["CardRoom"]
+
+[vars]
+# SAMPLE host PIN for staff running a room game from their phone. Change before going live
+# (later this can come from the back office's staff login instead).
+HOST_PIN = "2468"
+# "sample" = rooms show the sample bookings in src/rooms.js. Later: point BACKOFFICE_URL at the
+# back office so the welcome screen shows the real reservation for that room.
+BOOKINGS = "sample"
+BACKOFFICE_URL = ""
+# Question source. With BACKOFFICE_URL and the TRIVIA_SERVICE_TOKEN secret set, games get only the questions Aaron approved on the
+# back office's Trivia Questions page. If the back office can't be reached the last good copy is used, then the bundled bank.
+# REQUIRE_APPROVAL = "1" makes the bundled fallback leave out the questions still marked "needs review" (the 115 local ones).
+REQUIRE_APPROVAL = ""
+# Host video clips (approved in the back office) play before a question only when this is "1" for the bar (never with sound
+# otherwise); a rented room turns them on with a checkbox in its setup. Default off.
+BAR_HOST_VIDEOS = ""
+# Secret (set with `wrangler secret put TRIVIA_SERVICE_TOKEN`, same value as the back office's): TRIVIA_SERVICE_TOKEN
+# Winner discount, shown to winners as a one-time code. Leave empty until the amount is decided (for example "10% off your tab").
+REWARD_LABEL = ""
+# Bottom ticker (today's specials, upcoming events) and GravCap Quickfire breaks (video commercials / Rewards Club ad), all set
+# on the back office's "TV ticker & breaks" page. Public JSON, cached a minute. Unreachable or empty = no ticker, no breaks.
+TV_FEED_URL = "https://gravcap-backoffice.gravcapbrewing.workers.dev/api/public/tv-feed"
+
+# The back office lives on the same *.workers.dev account. A Worker fetch() to that public URL never
+# reaches it (live this returned HTTP 404, so the ticker stayed empty). Call it in-process instead.
+[[services]]
+binding = "BACKOFFICE"
+service = "gravcap-backoffice"
+

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GravCap Grand Prix · TV</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/kart/tv.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <header class="tv-top">
+    <img src="/assets/gravcap-logo.png" alt="GravCap Brewing">
+    <div class="tv-brand"><b>GravCap <em>Grand Prix</em></b><span id="where">Gravel Pit Circuit · Main Bar · Oxford, Michigan</span></div>
+    <div class="live-pill lobby" id="pill"><i></i> <span>On the grid</span></div>
+    <div class="tv-round"><b>Scan the code to race · no app needed</b><span>Phones are the steering wheels</span></div>
+    <div class="lap-badge"><svg viewBox="0 0 96 96"><circle class="bg" cx="48" cy="48" r="40"/><circle class="fg" id="lapArc" cx="48" cy="48" r="40" style="stroke-dashoffset:251.2"/></svg>
+      <div class="lbl"><strong id="lapTxt">0/3</strong><em>Lap</em></div></div>
+  </header>
+  <div class="track-wrap" id="track"></div>
+  <div class="dog hidden" id="dog">
+    <div class="dog-frame">
+      <video id="dogVid" playsinline muted preload="auto" poster="/kart/clips/poster.jpg"></video>
+      <div class="dog-tap" id="dogTap">Tap the screen for sound</div>
+    </div>
+    <div class="dog-cap" id="dogCap">ANNOUNCER</div>
+    <div class="dog-cta hidden" id="dogCta">Grab a kart, <em>scan to race</em> · no app needed</div>
+  </div>
+  <div class="center" id="center"></div>
+  <div class="lights hidden" id="lights"></div>
+  <div class="moment" id="moment"><div class="face"></div><div><div class="k"></div><div class="n"></div></div></div>
+  <aside class="side">
+    <div class="panel standings"><h3><span id="stTitle">On the grid</span> <small id="stSub"></small></h3><div id="rows"></div>
+      <div class="rest hidden" id="rest"><div class="lbl" id="restLbl"></div><div class="rows" id="restRows"></div></div></div>
+    <div class="panel join">
+      <div class="qrframe"><div class="qr-pad"><img id="qr" alt="Scan to race"></div><p>Scan to race<em>No app needed</em></p></div>
+      <div class="next"><div class="kicker" id="nextK">Next race</div><div class="clock" id="clock">--</div><div class="spots" id="spots">24 spots open</div></div>
+    </div>
+  </aside>
+  <footer class="ticker"><div class="mark">Coming up</div><div class="items" id="ticker"><span>GravCap Grand Prix<i></i>Scan the code to race</span></div></footer>
+  <div class="conn hidden" id="conn">Reconnecting…</div>
+</div>
+<script type="module" src="/kart/tv.js"></script>
+</body>
+</html>

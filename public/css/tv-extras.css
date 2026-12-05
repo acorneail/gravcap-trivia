@@ -1,0 +1,61 @@
+/* TV ticker and GravCap Quickfire break screens (public/js/tv-extras.js). Stage is a fixed 1920x1080. */
+.tk { position: absolute; left: 0; right: 0; bottom: 0; height: 66px; z-index: 3; display: flex; align-items: stretch; background: linear-gradient(180deg, rgba(8,18,12,.92), rgba(8,18,12,.98)); border-top: 3px solid var(--gold-500); box-shadow: 0 -10px 30px rgba(0,0,0,.35); }
+.tk.hidden { display: none; }
+.tk-badge { flex: none; display: flex; align-items: center; gap: 10px; padding: 0 22px 0 18px; background: var(--gold-500); color: var(--forest-950); font-weight: 900; font-size: 22px; letter-spacing: .12em; text-transform: uppercase; clip-path: polygon(0 0, 100% 0, calc(100% - 18px) 100%, 0 100%); padding-right: 40px; }
+.tk-badge img { height: 46px; width: auto; }
+.tk-view { flex: 1; overflow: hidden; position: relative; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); }
+.tk-track { position: absolute; top: 0; bottom: 0; left: 0; display: flex; align-items: center; white-space: nowrap; animation: tk-scroll 40s linear infinite; will-change: transform; }
+.tk-run { display: inline-flex; align-items: center; gap: 22px; padding-right: 22px; }
+@keyframes tk-scroll { from { transform: translateX(0); } to { transform: translateX(calc(-1 * var(--tk-w, 50%))); } }
+.tk-lbl { font-size: 18px; font-weight: 900; letter-spacing: .2em; text-transform: uppercase; color: var(--forest-950); background: var(--gold-200); border-radius: 8px; padding: 6px 12px; }
+.tk-it { display: inline-flex; align-items: baseline; gap: 12px; font-size: 28px; color: #fff; }
+.tk-it b { font-weight: 900; }
+.tk-it em { font-style: normal; font-weight: 900; color: var(--gold-500); }
+.tk-it small { font-size: 24px; font-weight: 700; color: var(--stone-200, #d9d5c9); }
+.tk-it i { font-style: normal; font-size: 17px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; background: #3f7a52; color: #fff; border-radius: 6px; padding: 3px 9px; align-self: center; }
+.tk-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--gold-500); flex: none; }
+.stage.has-ticker > .tv-foot { display: none; }
+.stage.has-ticker > .tv-main { bottom: 84px; }
+
+/* Hidden primed copies of commercial videos (public/js/tv-extras.js). Kept tiny but not display:none, so the browser will buffer them. */
+#brk-preload { position: absolute; left: 0; top: 0; width: 2px; height: 2px; overflow: hidden; opacity: 0; pointer-events: none; z-index: 0; }
+#brk-preload video { width: 2px; height: 2px; }
+
+/* Breaks */
+.brk { position: absolute; inset: 0; }
+.brk-video { border-radius: 28px; overflow: hidden; background: #000; border: 2px solid rgba(240,169,44,.3); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+.brk-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; opacity: 0; transition: opacity .3s; z-index: 1; }
+.brk-video.playing video { opacity: 1; }
+.brk-tag { z-index: 2; }
+/* Shown while the video loads, and instead of it if it can't play. */
+.brk-fallback { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; background: radial-gradient(circle at 50% 30%, #24442f, #0b160f 70%); }
+.brk-fallback img { height: 220px; } .brk-fallback b { font-size: 64px; font-weight: 900; color: #fff; }
+.brk-video.failed video { display: none; }
+.brk-tag { position: absolute; right: 26px; top: 22px; display: flex; align-items: center; gap: 14px; background: rgba(8,18,12,.82); border: 2px solid rgba(240,169,44,.5); border-radius: 999px; padding: 10px 24px 10px 12px; font-size: 26px; font-weight: 800; color: #fff; }
+.brk-tag > span:first-child { background: var(--gold-500); color: var(--forest-950); border-radius: 999px; padding: 4px 14px; font-size: 20px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
+.brk-left { font-variant-numeric: tabular-nums; }
+.brk-rw { display: flex; }
+.brk-card { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 520px; gap: 60px; align-items: center; padding: 56px 70px; background: radial-gradient(900px 600px at 0% 0%, rgba(240,169,44,.18), rgba(240,169,44,0) 60%), rgba(31,58,42,.86); }
+.brk-l h1 { font-size: 84px; line-height: 1.02; margin: 18px 0 34px; color: #fff; font-weight: 900; }
+.brk-ben { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.brk-ben li { position: relative; padding-left: 70px; font-size: 40px; font-weight: 800; line-height: 1.2; color: #fff; }
+.brk-ben li::before { content: "★"; position: absolute; left: 0; top: -2px; width: 52px; height: 52px; border-radius: 50%; background: var(--gold-500); color: var(--forest-950); display: grid; place-items: center; font-size: 30px; }
+.brk-qr { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.brk-qr .qf-code { padding: 18px; }
+.brk-qr .qf-code svg { width: 400px; height: 400px; display: block; background: #fff; border-radius: 16px; padding: 10px; box-sizing: border-box; }
+.brk-qr b { font-size: 46px; font-weight: 900; color: var(--gold-500); margin-top: 12px; }
+.brk-qr span { font-size: 28px; font-weight: 700; color: var(--stone-200, #d9d5c9); }
+.brk-qr.noqr { background: rgba(0,0,0,.25); border-radius: 26px; padding: 60px 30px; }
+.brk-tag .brk-left { color: var(--gold-500); font-weight: 900; }
+
+/* "Advertise here" break (local businesses) */
+.brk-ad .brk-chip { display: inline-block; margin-top: 22px; background: rgba(240,169,44,.16); border: 2px solid rgba(240,169,44,.55); color: var(--gold-500); border-radius: 999px; padding: 8px 22px; font-size: 26px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+.brk-ad .brk-l h1 { margin: 20px 0 26px; }
+.brk-body { margin: 0; font-size: 46px; font-weight: 700; line-height: 1.28; color: #f1efe8; max-width: 1000px; }
+.brk-qr .brk-url { font-size: 20px; font-weight: 700; color: #c9c4b5; width: max-content; max-width: 640px; overflow-wrap: anywhere; }
+
+/* "Tap once to turn on sound" chip (TV page only, hidden once sound is allowed) */
+.snd-chip { position: absolute; right: 28px; bottom: 90px; z-index: 6; display: flex; flex-direction: column; gap: 4px; max-width: 760px; padding: 16px 26px; border-radius: 18px; background: rgba(8,18,12,.94); border: 3px solid var(--gold-500); color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.5); }
+.snd-chip b { font-size: 28px; font-weight: 900; color: var(--gold-200); }
+.snd-chip span { font-size: 20px; color: var(--stone-300); }
+.snd-chip.hidden { display: none; }

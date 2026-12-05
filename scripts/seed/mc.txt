@@ -1,0 +1,373 @@
+# Multiple choice: genre|difficulty(1-3)|question|correct|wrong|wrong|wrong
+his|1|Who was the first President of the United States?|George Washington|John Adams|Thomas Jefferson|Benjamin Franklin
+his|1|In what year did the Titanic sink?|1912|1905|1915|1921
+his|2|Which empire built Machu Picchu?|Inca|Aztec|Maya|Olmec
+his|2|Who wrote the first draft of the Declaration of Independence?|Thomas Jefferson|John Adams|James Madison|Alexander Hamilton
+his|2|The Magna Carta was sealed in which year?|1215|1066|1492|1348
+his|1|Which wall fell in 1989?|Berlin Wall|Great Wall|Hadrian's Wall|Western Wall
+his|2|Who was the first woman to fly solo across the Atlantic?|Amelia Earhart|Bessie Coleman|Harriet Quimby|Jacqueline Cochran
+his|3|Which ancient wonder stood in Alexandria, Egypt?|The Lighthouse (Pharos)|The Hanging Gardens|The Colossus|The Temple of Artemis
+his|1|In which country did the Renaissance begin?|Italy|France|Spain|England
+his|2|Who was the British prime minister for most of World War II?|Winston Churchill|Neville Chamberlain|Clement Attlee|Anthony Eden
+his|1|In what year did humans first land on the Moon?|1969|1965|1972|1959
+his|2|Which U.S. president issued the Emancipation Proclamation?|Abraham Lincoln|Ulysses S. Grant|Andrew Johnson|James Buchanan
+his|3|The Hundred Years' War was fought mainly between England and which country?|France|Spain|Scotland|Netherlands
+his|2|Who was the first emperor of Rome?|Augustus|Julius Caesar|Nero|Caligula
+his|1|Which ship carried the Pilgrims to America in 1620?|Mayflower|Santa Maria|Endeavour|Discovery
+his|3|Which treaty ended World War I with Germany?|Treaty of Versailles|Treaty of Paris|Treaty of Ghent|Treaty of Utrecht
+his|2|The Battle of Hastings took place in which year?|1066|1215|1415|966
+his|2|Which pharaoh's nearly intact tomb was discovered in 1922?|Tutankhamun|Ramesses II|Khufu|Akhenaten
+his|2|What was the first artificial satellite, launched in 1957?|Sputnik 1|Explorer 1|Vostok 1|Telstar
+his|2|Which U.S. state was purchased from Russia in 1867?|Alaska|Hawaii|Washington|Oregon
+his|2|Who was known as the "Maid of Orléans"?|Joan of Arc|Marie Antoinette|Catherine de' Medici|Eleanor of Aquitaine
+his|3|In which city was Archduke Franz Ferdinand assassinated in 1914?|Sarajevo|Vienna|Belgrade|Budapest
+his|1|Which founding document begins "We the People"?|U.S. Constitution|Declaration of Independence|Bill of Rights|Gettysburg Address
+his|2|Who was the 16th President of the United States?|Abraham Lincoln|James Polk|Andrew Jackson|Zachary Taylor
+his|3|Which civilization built the city of Tenochtitlan?|Aztec|Inca|Maya|Olmec
+sci|1|What is the chemical symbol for gold?|Au|Ag|Gd|Go
+sci|1|Which planet is known as the Red Planet?|Mars|Venus|Jupiter|Mercury
+sci|1|Which gas do plants absorb from the air to make food?|Carbon dioxide|Oxygen|Nitrogen|Helium
+sci|2|What is the hardest natural substance?|Diamond|Quartz|Titanium|Granite
+sci|2|How many bones are in the adult human body?|206|186|226|300
+sci|1|What is the largest planet in our solar system?|Jupiter|Saturn|Neptune|Earth
+sci|2|Which part of the cell is known as its powerhouse?|Mitochondria|Nucleus|Ribosome|Golgi apparatus
+sci|2|What is the most abundant gas in Earth's atmosphere?|Nitrogen|Oxygen|Carbon dioxide|Argon
+sci|1|Who developed the theory of general relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Stephen Hawking
+sci|2|What is the chemical symbol for sodium?|Na|So|Sd|Sn
+sci|2|At sea level, water boils at what temperature in Fahrenheit?|212°F|200°F|180°F|232°F
+sci|3|Roughly how fast does light travel, in miles per second?|186,000|67,000|1,000,000|25,000
+sci|2|Which blood type is known as the universal donor?|O negative|AB positive|A positive|B negative
+sci|1|Which planet has the most famous rings?|Saturn|Uranus|Neptune|Jupiter
+sci|3|What is the smallest prime number?|2|1|3|0
+sci|2|Which organ produces insulin?|Pancreas|Liver|Kidney|Spleen
+sci|2|Which element has the atomic number 1?|Hydrogen|Helium|Oxygen|Carbon
+sci|2|Which scientist described the three laws of motion?|Isaac Newton|Galileo Galilei|Johannes Kepler|Albert Einstein
+sci|3|What is the closest star to Earth after the Sun?|Proxima Centauri|Sirius|Betelgeuse|Vega
+sci|2|What is the main ingredient in ordinary glass?|Sand (silica)|Limestone|Clay|Salt
+sci|1|How many chambers does the human heart have?|4|2|3|6
+sci|3|What is the pH of pure water?|7|0|5|10
+sci|2|Which vitamin does your skin make from sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+sci|2|What is the boiling point of water in Celsius at sea level?|100°C|90°C|120°C|212°C
+sci|3|What particle in an atom has no electric charge?|Neutron|Proton|Electron|Positron
+sci|2|Which planet is closest to the Sun?|Mercury|Venus|Mars|Earth
+geo|1|What is the capital of Canada?|Ottawa|Toronto|Montreal|Vancouver
+geo|2|What is the longest river in South America?|Amazon|Paraná|Orinoco|Magdalena
+geo|1|What is the largest ocean on Earth?|Pacific|Atlantic|Indian|Arctic
+geo|2|Mount Everest sits on the border of Nepal and which other country?|China|India|Bhutan|Pakistan
+geo|2|What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth
+geo|2|What is the largest hot desert in the world?|Sahara|Gobi|Kalahari|Mojave
+geo|1|How many continents are there?|7|5|6|8
+geo|2|What is the smallest country in the world by area?|Vatican City|Monaco|San Marino|Liechtenstein
+geo|1|Which U.S. state has the most people?|California|Texas|Florida|New York
+geo|1|What is the capital of Japan?|Tokyo|Osaka|Kyoto|Hiroshima
+geo|1|Which river flows through Egypt?|Nile|Tigris|Congo|Niger
+geo|2|What is the capital of Iceland?|Reykjavík|Oslo|Helsinki|Nuuk
+geo|1|Which U.S. state is known as the Lone Star State?|Texas|Oklahoma|Arizona|Nevada
+geo|1|Which country is shaped like a boot?|Italy|Greece|Portugal|Croatia
+geo|3|What is the deepest known point in the ocean?|Challenger Deep|Puerto Rico Trench|Tonga Trench|Java Trench
+geo|2|Which African country has the largest population?|Nigeria|Egypt|Ethiopia|South Africa
+geo|2|Which mountain range is the traditional boundary between Europe and Asia?|Ural Mountains|Alps|Himalayas|Carpathians
+geo|1|What is the largest U.S. state by area?|Alaska|Texas|California|Montana
+geo|1|What is the capital of Spain?|Madrid|Barcelona|Seville|Lisbon
+geo|3|Which country has the most natural lakes?|Canada|Russia|United States|Finland
+geo|2|What is the tallest waterfall in the world?|Angel Falls|Niagara Falls|Victoria Falls|Iguazu Falls
+geo|1|Which U.S. state is made up entirely of islands?|Hawaii|Alaska|Rhode Island|Florida
+geo|2|What is the capital of New Zealand?|Wellington|Auckland|Christchurch|Queenstown
+geo|2|What is the capital of Brazil?|Brasília|Rio de Janeiro|São Paulo|Salvador
+geo|2|Which U.S. state is home to the Grand Canyon?|Arizona|Utah|Nevada|Colorado
+spo|1|How many players does one team have on the field in American football?|11|9|10|12
+spo|1|In which sport would you perform a slam dunk?|Basketball|Volleyball|Tennis|Football
+spo|1|How many holes are in a standard round of golf?|18|9|12|20
+spo|2|Which country has won the most men's FIFA World Cups?|Brazil|Germany|Italy|Argentina
+spo|2|Which sport has been played on the Moon?|Golf|Baseball|Frisbee|Tennis
+spo|2|How long is a marathon, in miles?|26.2|24.6|25|30
+spo|1|In bowling, what is it called when you knock down all ten pins on the first ball?|Strike|Spare|Turkey|Split
+spo|2|Three strikes in a row in bowling is called a what?|Turkey|Hat trick|Triple|Eagle
+spo|1|What do you call three goals by one player in a hockey game?|Hat trick|Triple play|Turkey|Grand slam
+spo|1|How many points is a touchdown worth in American football?|6|7|3|5
+spo|1|Which tennis tournament is played on grass in London?|Wimbledon|US Open|French Open|Australian Open
+spo|3|Who holds the record for most career home runs in Major League Baseball?|Barry Bonds|Hank Aaron|Babe Ruth|Alex Rodriguez
+spo|1|Michael Jordan won six NBA titles with which team?|Chicago Bulls|Washington Wizards|Detroit Pistons|Los Angeles Lakers
+spo|3|What is the diameter of a regulation basketball hoop, in inches?|18|16|20|24
+spo|1|How many periods are in a regulation NHL game?|3|2|4|5
+spo|1|In which sport is the Stanley Cup awarded?|Ice hockey|Basketball|Baseball|Football
+spo|2|Which country hosted the first modern Olympics in 1896?|Greece|France|England|United States
+spo|2|In darts, what is the highest score possible with a single dart?|60|50|100|25
+spo|1|How many players does a baseball team have on the field on defense?|9|10|8|11
+spo|2|What is the distance between bases in Major League Baseball?|90 feet|60 feet|100 feet|80 feet
+spo|2|What color jersey does the overall leader of the Tour de France wear?|Yellow|Green|Pink|Polka dot
+spo|2|In golf, what is one under par on a hole called?|Birdie|Eagle|Bogey|Albatross
+spo|1|Which sport uses the terms "love" and "deuce"?|Tennis|Badminton|Squash|Golf
+spo|2|How many players does an ice hockey team have on the ice, including the goalie?|6|5|7|11
+spo|2|In cornhole, how many points is a bag that goes through the hole worth?|3|1|2|5
+spo|2|How many players are on the court for one basketball team?|5|6|7|4
+spo|3|In which sport would you see a "googly" bowled?|Cricket|Bowling|Lacrosse|Curling
+mov|1|Which movie features the line "May the Force be with you"?|Star Wars|Star Trek|Dune|Guardians of the Galaxy
+mov|1|What is the name of the cowboy doll in Toy Story?|Woody|Buzz|Jessie|Andy
+mov|2|Who directed Jaws and E.T. the Extra-Terrestrial?|Steven Spielberg|George Lucas|James Cameron|Ridley Scott
+mov|3|Which film won the first Academy Award for Best Animated Feature?|Shrek|Monsters, Inc.|Finding Nemo|Ice Age
+mov|1|What color are Dorothy's slippers in the 1939 film The Wizard of Oz?|Ruby red|Silver|Gold|Emerald green
+mov|1|Which actor played Jack in Titanic (1997)?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Johnny Depp
+mov|1|Which movie gave us the line "I'll be back"?|The Terminator|Die Hard|RoboCop|Predator
+mov|1|What fictional city does Batman protect?|Gotham City|Metropolis|Star City|Central City
+mov|1|Which 1993 movie brings dinosaurs back to life on an island park?|Jurassic Park|The Land Before Time|King Kong|Godzilla
+mov|2|Who composed the scores for Star Wars, Jaws and Indiana Jones?|John Williams|Hans Zimmer|Danny Elfman|Howard Shore
+mov|1|Which hobbit did Elijah Wood play in The Lord of the Rings films?|Frodo Baggins|Bilbo Baggins|Samwise Gamgee|Pippin Took
+mov|2|In Back to the Future, what speed must the DeLorean hit to travel in time?|88 mph|99 mph|77 mph|120 mph
+mov|1|What is the name of the wizarding school in Harry Potter?|Hogwarts|Durmstrang|Beauxbatons|Ilvermorny
+mov|3|Which film won Best Picture at the Oscars in March 1995?|Forrest Gump|Pulp Fiction|The Shawshank Redemption|Four Weddings and a Funeral
+mov|2|What is Indiana Jones afraid of?|Snakes|Spiders|Heights|Rats
+mov|3|Which classic film includes the line "Here's looking at you, kid"?|Casablanca|Gone with the Wind|Citizen Kane|The Maltese Falcon
+mov|1|In Finding Nemo, what kind of fish is Nemo?|Clownfish|Blue tang|Angelfish|Goldfish
+mov|2|Who played the Joker in The Dark Knight (2008)?|Heath Ledger|Jack Nicholson|Joaquin Phoenix|Jared Leto
+mov|1|Which 1984 movie features a giant marshmallow man stomping through New York?|Ghostbusters|Gremlins|Beetlejuice|Big
+mov|1|Which Pixar film stars a rat who wants to cook in Paris?|Ratatouille|Luca|Coco|Up
+mov|3|What was Disney's first feature-length animated film?|Snow White and the Seven Dwarfs|Pinocchio|Fantasia|Bambi
+mov|1|What sport does Rocky Balboa compete in?|Boxing|Wrestling|Football|Karate
+mov|2|In Home Alone, which city is Kevin's family flying to?|Paris|London|Rome|Miami
+mov|2|Which movie features the quote "There's no place like home"?|The Wizard of Oz|E.T.|Home Alone|Up
+mov|2|What is the name of the ship in Pirates of the Caribbean captained by Jack Sparrow?|Black Pearl|Flying Dutchman|Queen Anne's Revenge|Jolly Roger
+mov|2|In The Matrix, which pill does Neo take?|Red|Blue|Green|White
+mus|1|Which band recorded "Hey Jude"?|The Beatles|The Rolling Stones|The Who|Queen
+mus|1|Who is known as the "King of Pop"?|Michael Jackson|Elvis Presley|Prince|Justin Timberlake
+mus|1|Who is known as the "King of Rock and Roll"?|Elvis Presley|Chuck Berry|Little Richard|Buddy Holly
+mus|1|Freddie Mercury was the lead singer of which band?|Queen|Aerosmith|Journey|Def Leppard
+mus|1|How many strings does a standard guitar have?|6|4|5|8
+mus|1|Which artist released the album Purple Rain?|Prince|David Bowie|Michael Jackson|Madonna
+mus|1|Which instrument usually has 88 keys?|Piano|Organ|Accordion|Harpsichord
+mus|2|Who recorded the 1967 hit "Respect" and became known as the Queen of Soul?|Aretha Franklin|Diana Ross|Tina Turner|Whitney Houston
+mus|2|Which band released "Hotel California"?|Eagles|Fleetwood Mac|Journey|Boston
+mus|2|Which singer is nicknamed "The Boss"?|Bruce Springsteen|Bob Seger|Tom Petty|Billy Joel
+mus|2|Which Nirvana album includes "Smells Like Teen Spirit"?|Nevermind|In Utero|Bleach|Ten
+mus|3|Who composed the "Moonlight Sonata"?|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Johann Sebastian Bach|Frédéric Chopin
+mus|1|Who sang "Like a Prayer"?|Madonna|Cyndi Lauper|Whitney Houston|Janet Jackson
+mus|1|Which rapper's real name is Marshall Mathers?|Eminem|Dr. Dre|50 Cent|Snoop Dogg
+mus|1|Which band recorded "Don't Stop Believin'"?|Journey|REO Speedwagon|Foreigner|Styx
+mus|3|In which year was AC/DC's album Back in Black released?|1980|1975|1984|1978
+mus|1|Which artist sang "Shake It Off" (2014)?|Taylor Swift|Katy Perry|Ariana Grande|Lady Gaga
+mus|3|What is the title of Lady Gaga's 2008 debut album?|The Fame|Born This Way|Artpop|Chromatica
+mus|2|Which group sang "I Want It That Way"?|Backstreet Boys|NSYNC|98 Degrees|Boyz II Men
+mus|1|Johnny Cash was known as "The Man in" which color?|Black|White|Blue|Red
+mus|2|Which band recorded "Sweet Home Alabama"?|Lynyrd Skynyrd|The Allman Brothers Band|ZZ Top|Creedence Clearwater Revival
+mus|2|Which country star wrote and recorded "Jolene" and "9 to 5"?|Dolly Parton|Loretta Lynn|Reba McEntire|Patsy Cline
+mus|3|What was the Beatles' first No. 1 single in the United States?|I Want to Hold Your Hand|Love Me Do|She Loves You|Help!
+mus|2|Which band released the album The Dark Side of the Moon?|Pink Floyd|Led Zeppelin|The Doors|Genesis
+mus|2|Which singer is known for the hit "Rolling in the Deep"?|Adele|Amy Winehouse|Duffy|Sia
+mus|2|Who was the lead singer of The Doors?|Jim Morrison|Robert Plant|Mick Jagger|Roger Daltrey
+tv|1|What is the name of the coffee shop in Friends?|Central Perk|Monk's Café|The Max|Luke's Diner
+tv|1|In the U.S. version of The Office, what company do the characters work for?|Dunder Mifflin|Wernham Hogg|Initech|Vance Refrigeration
+tv|1|In which city is the sitcom Cheers set?|Boston|New York|Chicago|Philadelphia
+tv|1|Which animated family lives in Springfield?|The Simpsons|The Griffins|The Belchers|The Smiths
+tv|2|What is Homer Simpson's favorite brand of beer?|Duff|Buzz|Krusty|Moe's
+tv|1|In Breaking Bad, what subject does Walter White teach?|Chemistry|Physics|Biology|Math
+tv|2|On which fictional continent does most of Game of Thrones take place?|Westeros|Essos|Middle-earth|Narnia
+tv|1|Which show features a parallel dimension called the Upside Down?|Stranger Things|Dark|Fringe|The X-Files
+tv|2|In Seinfeld, what is Kramer's first name?|Cosmo|Jerry|George|Newman
+tv|2|What is the name of the bar in It's Always Sunny in Philadelphia?|Paddy's Pub|MacLaren's Pub|The Drunken Clam|Moe's Tavern
+tv|2|In How I Met Your Mother, which bar do the friends hang out at?|MacLaren's Pub|Paddy's Pub|Central Perk|The Regal Beagle
+tv|2|Which show is set in the fictional town of Pawnee, Indiana?|Parks and Recreation|Community|The Office|Superstore
+tv|1|What color is the TARDIS in Doctor Who?|Blue|Red|Green|Black
+tv|3|In what year did The Simpsons premiere as a half-hour series?|1989|1985|1992|1995
+tv|2|In Friends, what is the name of Ross's pet monkey?|Marcel|Bubbles|Abu|George
+tv|1|Which reality show challenges players to "outwit, outplay, outlast"?|Survivor|Big Brother|The Amazing Race|The Bachelor
+tv|1|In The Big Bang Theory, who is Sheldon's roommate?|Leonard|Howard|Raj|Stuart
+tv|1|What nickname did fans give Grogu in The Mandalorian?|Baby Yoda|Little Jedi|Mini Mando|Space Gremlin
+tv|2|What is the family's last name in Bob's Burgers?|Belcher|Pritchett|Griffin|Heffley
+tv|3|In Mad Men, Don Draper works at which advertising agency?|Sterling Cooper|Pearson Hardman|Waystar Royco|Vance Refrigeration
+tv|1|In which underwater town does SpongeBob SquarePants live?|Bikini Bottom|Coral Cove|Shell City|Rock Bottom
+tv|1|Ted Lasso is an American coach hired to manage which sport in England?|Soccer|Rugby|Cricket|Basketball
+tv|2|Which TV character says "Bazinga!"?|Sheldon Cooper|Barney Stinson|Chandler Bing|Michael Scott
+tv|2|Which TV series follows the Dutton family on a Montana ranch?|Yellowstone|Ozark|Longmire|Justified
+tv|2|What is the name of the paper company branch manager played by Steve Carell?|Michael Scott|Dwight Schrute|Jim Halpert|Andy Bernard
+food|1|What is the main ingredient in guacamole?|Avocado|Lime|Tomato|Green pepper
+food|2|Which nut is the base of marzipan?|Almond|Cashew|Walnut|Hazelnut
+food|2|Which spice comes from crocus flowers and is the most expensive by weight?|Saffron|Vanilla|Cardamom|Turmeric
+food|1|What is the main ingredient in hummus?|Chickpeas|Lentils|Black beans|Fava beans
+food|3|Which pasta's name means "little ears" in Italian?|Orecchiette|Farfalle|Fusilli|Penne
+food|2|The mojito cocktail comes from which country?|Cuba|Mexico|Brazil|Spain
+food|1|Tequila is made from which plant?|Blue agave|Cactus|Sugarcane|Corn
+food|3|Which fruit is known as the "king of fruits" in Southeast Asia?|Durian|Mango|Jackfruit|Lychee
+food|1|What is the main green ingredient in classic pesto?|Basil|Parsley|Spinach|Cilantro
+food|1|True Champagne must come from which country?|France|Italy|Spain|Germany
+food|2|What meat is traditionally used in a Reuben sandwich?|Corned beef|Turkey|Ham|Roast beef
+food|1|Traditional Japanese sake is brewed from which grain?|Rice|Barley|Wheat|Millet
+food|1|What gives a Bloody Mary its red color?|Tomato juice|Cranberry juice|Grenadine|Beet juice
+food|2|Gin gets its main flavor from which berry?|Juniper|Elderberry|Blueberry|Cranberry
+food|1|What is the base spirit in a margarita?|Tequila|Rum|Vodka|Gin
+food|2|What is the base spirit in a Moscow Mule?|Vodka|Gin|Rum|Bourbon
+food|2|Bourbon must be made in which country?|United States|Scotland|Ireland|Canada
+food|3|By law, bourbon's grain mix must be at least what percent corn?|51%|40%|75%|90%
+food|1|Paella comes from which country?|Spain|Italy|Mexico|Portugal
+food|2|What is the Japanese dish of sliced raw fish served without rice?|Sashimi|Nigiri|Maki|Tempura
+food|2|After water, what is the most consumed drink in the world?|Tea|Coffee|Beer|Milk
+food|1|Which cheese is used in a classic Caprese salad?|Mozzarella|Feta|Cheddar|Parmesan
+food|1|Kimchi is a staple of which country's cuisine?|Korea|Japan|Thailand|Vietnam
+food|2|Which country is the origin of the dish poutine?|Canada|France|Belgium|United States
+food|2|What is the main ingredient of a traditional tzatziki sauce?|Yogurt|Mayonnaise|Sour cream|Cream cheese
+food|2|A Negroni is made with gin, vermouth and which bitter liqueur?|Campari|Aperol|Amaretto|Kahlúa
+beer|1|What are the four main ingredients of beer?|Water, malt, hops, yeast|Water, wheat, sugar, yeast|Malt, hops, honey, water|Water, barley, corn, salt
+beer|1|Which flower gives beer bitterness and aroma?|Hops|Lavender|Chamomile|Elderflower
+beer|1|What does IPA stand for?|India Pale Ale|International Pale Ale|Imperial Porter Ale|Irish Pale Ale
+beer|1|What does ABV stand for?|Alcohol by volume|Ale brewing value|Average beer volume|Alcohol before vintage
+beer|2|What does IBU measure in beer?|Bitterness|Alcohol|Color|Carbonation
+beer|1|Which German city hosts Oktoberfest?|Munich|Berlin|Hamburg|Cologne
+beer|2|Compared to ales, lagers are fermented at what kind of temperature?|Cooler|Warmer|The same|Boiling
+beer|1|Guinness is the most famous example of which dark beer style?|Stout|Pilsner|Hefeweizen|Saison
+beer|2|The pilsner style was born in which modern-day country?|Czech Republic|Germany|Belgium|Austria
+beer|1|Hefeweizen is brewed with a large share of which grain?|Wheat|Rye|Oats|Corn
+beer|3|What is the name of the 1516 Bavarian beer purity law?|Reinheitsgebot|Kölsch Konvention|Bierordnung|Weissbier Act
+beer|2|Which country is most famous for Trappist beers brewed by monks?|Belgium|Ireland|England|Denmark
+beer|1|What is a "growler"?|A jug for carrying draft beer home|A very bitter IPA|A tasting flight|A keg tap handle
+beer|1|A "flight" of beer is what?|A set of small tasting pours|A pitcher shared by a table|A beer served on a plane|A double pour
+beer|2|What is adding hops after or during fermentation called?|Dry hopping|Wet hopping|Cold crashing|Sparging
+beer|3|What is "wort"?|The sweet liquid from mashed grain before fermentation|Spent yeast|A hop variety|The foam on a beer
+beer|1|What is the foam on top of a poured beer called?|Head|Crown|Cap|Collar
+beer|3|Kölsch is a beer style from which German city?|Cologne|Munich|Düsseldorf|Berlin
+beer|2|What gas is most commonly used to carbonate beer?|Carbon dioxide|Nitrogen|Oxygen|Helium
+beer|2|A "nitro" stout gets its creamy texture from which gas?|Nitrogen|Carbon dioxide|Helium|Argon
+beer|2|What is a "session" beer?|A lower-alcohol beer you can enjoy a few of|A beer brewed once a year|A barrel-aged beer|A sour beer
+beer|1|Which grain is malted for most beer?|Barley|Rice|Corn|Oats
+beer|3|Which bacteria is commonly used to sour beers like Berliner Weisse and gose?|Lactobacillus|E. coli|Salmonella|Streptococcus
+beer|2|What does "Imperial" usually mean on a beer label?|A stronger, higher-alcohol version|Brewed in the United Kingdom|Aged in barrels|Extra carbonated
+beer|3|Which American hop variety, released in 1972, is known for grapefruit and citrus notes?|Cascade|Saaz|Hallertau|Fuggle
+beer|2|What does a brewer's yeast turn sugar into?|Alcohol and carbon dioxide|Water and oxygen|Vinegar|Protein
+beer|2|What is a beer "tap handle" attached to?|A draft faucet|A bottle cap|A fermenter lid|A keg's bottom valve
+beer|3|What is the name for the vessel where grain is soaked in hot water at the start of brewing?|Mash tun|Bright tank|Firkin|Hop back
+pop|1|What is the name of Nintendo's mustached plumber hero?|Mario|Luigi|Wario|Toad
+pop|1|Which app is known for short videos and a "For You" page?|TikTok|Snapchat|Pinterest|LinkedIn
+pop|2|What is the best-selling video game of all time?|Minecraft|Tetris|Grand Theft Auto V|Wii Sports
+pop|1|What color is Pac-Man?|Yellow|Red|Blue|Green
+pop|2|In what year was the first iPhone released?|2007|2005|2009|2010
+pop|1|What is the name of Harry Potter's owl?|Hedwig|Errol|Pigwidgeon|Fawkes
+pop|1|In the U.S. version of Monopoly, which property is the most expensive?|Boardwalk|Park Place|Marvin Gardens|Pennsylvania Avenue
+pop|1|How many squares are on a chessboard?|64|32|81|100
+pop|1|What is the name of Ash's yellow Pokémon partner?|Pikachu|Jigglypuff|Psyduck|Togepi
+pop|1|Which superhero is secretly Peter Parker?|Spider-Man|Batman|Iron Man|Superman
+pop|1|Which board game asks if it was "Colonel Mustard in the library with the candlestick"?|Clue|Sorry!|Risk|Scrabble
+pop|1|What is the name of Mickey Mouse's dog?|Pluto|Goofy|Max|Chip
+pop|2|In what year did Facebook launch?|2004|2002|2006|2008
+pop|1|Which famous doll did Mattel introduce in 1959?|Barbie|Cabbage Patch Kid|American Girl|Raggedy Ann
+pop|1|Squid Game premiered on which streaming service?|Netflix|Hulu|Disney+|Prime Video
+pop|1|Which video game series stars Master Chief?|Halo|Call of Duty|Gears of War|Destiny
+pop|2|In Fortnite, what vehicle drops players onto the island?|Battle Bus|Sky Van|Drop Ship|Party Plane
+pop|1|Which game's slogan is "Gotta catch 'em all"?|Pokémon|Digimon|Yu-Gi-Oh!|Animal Crossing
+pop|2|Which company created the Xbox?|Microsoft|Sony|Nintendo|Sega
+pop|2|What is Sonic the Hedgehog's color?|Blue|Green|Red|Yellow
+pop|2|What is the name of the princess Mario usually rescues?|Princess Peach|Princess Zelda|Princess Daisy|Princess Rosalina
+pop|3|Which falling-block puzzle game was created in the Soviet Union in 1984?|Tetris|Snake|Lemmings|Bejeweled
+pop|2|In Scrabble, how many points is the letter Q worth?|10|8|5|12
+pop|2|What is the most-followed sport league in the U.S. by TV audience?|NFL|MLB|NBA|NHL
+lit|1|Who wrote "Romeo and Juliet"?|William Shakespeare|Christopher Marlowe|Charles Dickens|John Milton
+lit|1|Who wrote the novel "1984"?|George Orwell|Aldous Huxley|Ray Bradbury|H.G. Wells
+lit|1|Which detective lives at 221B Baker Street?|Sherlock Holmes|Hercule Poirot|Sam Spade|Philip Marlowe
+lit|1|Who wrote "Pride and Prejudice"?|Jane Austen|Charlotte Brontë|Emily Brontë|Mary Shelley
+lit|2|In "Moby-Dick," what is the captain's name?|Ahab|Nemo|Hook|Queeg
+lit|1|Who wrote "The Great Gatsby"?|F. Scott Fitzgerald|Ernest Hemingway|John Steinbeck|William Faulkner
+lit|1|What is the first book of the Bible?|Genesis|Exodus|Psalms|Matthew
+lit|1|Who wrote "The Cat in the Hat"?|Dr. Seuss|Shel Silverstein|Roald Dahl|Maurice Sendak
+lit|1|Which fictional land is reached through a wardrobe?|Narnia|Oz|Wonderland|Neverland
+lit|2|Who wrote "Frankenstein"?|Mary Shelley|Bram Stoker|Edgar Allan Poe|H.P. Lovecraft
+lit|2|Which author created the detective Hercule Poirot?|Agatha Christie|Arthur Conan Doyle|Dorothy L. Sayers|Raymond Chandler
+lit|1|What do you call a word that reads the same forward and backward?|Palindrome|Anagram|Homonym|Acronym
+lit|1|Who wrote "To Kill a Mockingbird"?|Harper Lee|Truman Capote|John Steinbeck|Flannery O'Connor
+lit|1|Which Stephen King novel features a clown named Pennywise?|It|Carrie|The Shining|Misery
+lit|1|Who wrote "The Hobbit"?|J.R.R. Tolkien|C.S. Lewis|J.K. Rowling|George R.R. Martin
+lit|2|Who wrote "The Old Man and the Sea"?|Ernest Hemingway|Herman Melville|Jack London|Mark Twain
+lit|2|In Homer's "Odyssey," which hero is trying to get home?|Odysseus|Achilles|Hector|Perseus
+lit|1|What is the plural of "moose"?|Moose|Mooses|Meese|Moosen
+lit|2|Who wrote "Fahrenheit 451"?|Ray Bradbury|Isaac Asimov|Kurt Vonnegut|Philip K. Dick
+lit|1|Which Shakespeare play includes "To be, or not to be"?|Hamlet|Macbeth|Othello|King Lear
+lit|2|Which Mark Twain character paints a fence and gets his friends to do it for him?|Tom Sawyer|Huckleberry Finn|Jim|Becky Thatcher
+lit|2|Which Charles Dickens story features Ebenezer Scrooge?|A Christmas Carol|Oliver Twist|Great Expectations|Bleak House
+lit|3|Who wrote "One Hundred Years of Solitude"?|Gabriel García Márquez|Isabel Allende|Jorge Luis Borges|Pablo Neruda
+nat|1|What is the fastest land animal?|Cheetah|Lion|Pronghorn|Greyhound
+nat|1|What is the largest animal on Earth?|Blue whale|African elephant|Giraffe|Sperm whale
+nat|1|How many legs does a spider have?|8|6|10|12
+nat|2|What is a group of crows called?|A murder|A pride|A gaggle|A pod
+nat|1|What is a group of lions called?|A pride|A pack|A herd|A school
+nat|1|What is the only mammal capable of true flight?|Bat|Flying squirrel|Sugar glider|Colugo
+nat|2|How many hearts does an octopus have?|3|1|2|8
+nat|1|What is the tallest animal?|Giraffe|Elephant|Moose|Ostrich
+nat|1|What do giant pandas mostly eat?|Bamboo|Fish|Berries|Insects
+nat|1|What kind of animal is a Komodo dragon?|Lizard|Snake|Crocodile|Turtle
+nat|1|Which tree produces acorns?|Oak|Maple|Pine|Birch
+nat|1|What is a baby kangaroo called?|Joey|Kid|Cub|Pup
+nat|1|What is the largest bird in the world?|Ostrich|Emu|Albatross|Condor
+nat|2|What is the largest species of shark?|Whale shark|Great white shark|Hammerhead|Tiger shark
+nat|1|What is a female deer called?|Doe|Hen|Mare|Sow
+nat|1|Which animal is called the "ship of the desert"?|Camel|Horse|Elephant|Donkey
+nat|1|What do bees collect from flowers to make honey?|Nectar|Pollen|Sap|Dew
+nat|3|What color is a polar bear's skin?|Black|White|Pink|Gray
+nat|1|How many arms does a typical starfish have?|5|4|6|8
+nat|2|Which bird is the national bird of the United States?|Bald eagle|Wild turkey|Golden eagle|Red-tailed hawk
+nat|2|What do caterpillars turn into?|Butterflies or moths|Beetles|Dragonflies|Bees
+nat|3|How many species of bear live in North America?|3|2|4|6
+loc|1|Oxford, Michigan is in which county?|Oakland County|Macomb County|Lapeer County|Genesee County
+loc|2|What city is the county seat of Oakland County?|Pontiac|Troy|Royal Oak|Southfield
+loc|1|What is the capital of Michigan?|Lansing|Detroit|Grand Rapids|Ann Arbor
+loc|1|What is Michigan's state bird?|American robin|Northern cardinal|Black-capped chickadee|Common loon
+loc|2|What is Michigan's state tree?|Eastern white pine|Sugar maple|Red oak|Paper birch
+loc|2|What is Michigan's state stone?|Petoskey stone|Granite|Agate|Marble
+loc|2|What is Michigan's state flower?|Apple blossom|Rose|Trillium|Lilac
+loc|2|What is Michigan's state fish?|Brook trout|Walleye|Yellow perch|Largemouth bass
+loc|3|What is Michigan's state reptile?|Painted turtle|Snapping turtle|Garter snake|Box turtle
+loc|1|In what year did the Mackinac Bridge open?|1957|1947|1962|1969
+loc|1|The Mackinac Bridge connects Mackinaw City with which city?|St. Ignace|Sault Ste. Marie|Marquette|Escanaba
+loc|1|Which Great Lake does Michigan NOT touch?|Lake Ontario|Lake Erie|Lake Huron|Lake Superior
+loc|2|In what year did Michigan become a state?|1837|1812|1850|1803
+loc|2|Who founded Detroit in 1701?|Antoine de la Mothe Cadillac|Jacques Marquette|Louis Jolliet|Samuel de Champlain
+loc|1|Which Detroit record label did Berry Gordy found?|Motown|Stax|Chess|Atlantic
+loc|2|What nickname did Motown's first headquarters on West Grand Boulevard carry?|Hitsville U.S.A.|Soulsville U.S.A.|Motor City Sound|Studio Detroit
+loc|1|Which Michigan island famously bans most cars, so visitors get around by horse, bike or on foot?|Mackinac Island|Grosse Ile|Drummond Island|Harsens Island
+loc|2|Which road forms much of Detroit's northern border, separating Wayne County from Oakland and Macomb?|8 Mile Road|12 Mile Road|Telegraph Road|Big Beaver Road
+loc|2|The Detroit Pistons played at The Palace from 1988 to 2017 in which Oakland County city?|Auburn Hills|Pontiac|Troy|Rochester Hills
+loc|2|In which city did the Detroit Lions play at the Silverdome?|Pontiac|Auburn Hills|Detroit|Dearborn
+loc|3|Which Super Bowl was played at the Pontiac Silverdome in January 1982?|Super Bowl XVI|Super Bowl XL|Super Bowl X|Super Bowl XX
+loc|1|The Detroit Zoo is located in which city?|Royal Oak|Detroit|Ferndale|Birmingham
+loc|1|Which famous August car cruise rolls up Woodward Avenue through Oakland County?|Woodward Dream Cruise|Motor City Rally|Autorama|Mitten Cruise
+loc|2|Pine Knob Music Theatre is in which Oakland County community?|Clarkston (Independence Twp.)|Novi|Rochester|Milford
+loc|2|Meadow Brook Hall, the Matilda Dodge Wilson mansion, sits on which university's campus?|Oakland University|Michigan State University|Wayne State University|University of Michigan
+loc|2|What is Oakland University's mascot?|Golden Grizzlies|Wolverines|Spartans|Chippewas
+loc|1|Which state highway runs through downtown Oxford?|M-24|M-59|M-15|I-75
+loc|1|Which neighboring village sits just south of Oxford along M-24?|Lake Orion|Clarkston|Romeo|Holly
+loc|2|Which rail-trail runs through Oxford?|Polly Ann Trail|Paint Creek Trail|Clinton River Trail|Macomb Orchard Trail
+loc|2|The Paint Creek Trail connects Rochester with which village?|Lake Orion|Oxford|Romeo|Clarkston
+loc|2|Oxford has long been known for which natural resource dug from local pits?|Gravel|Copper|Salt|Iron ore
+loc|2|Which automaker has its U.S. headquarters and tech center in Auburn Hills?|Chrysler (Stellantis)|Ford|General Motors|Tesla
+loc|2|Which car brand, discontinued in 2010, shares its name with Oakland County's seat?|Pontiac|Saturn|Oldsmobile|Mercury
+loc|2|Which outlet mall is in Auburn Hills?|Great Lakes Crossing|Twelve Oaks|Somerset Collection|Partridge Creek
+loc|2|The Cranbrook arts and education community is in which city?|Bloomfield Hills|Birmingham|West Bloomfield|Farmington Hills
+loc|2|Which pop superstar graduated from Adams High School in Rochester Hills?|Madonna|Aretha Franklin|Diana Ross|Sheryl Crow
+loc|2|What is the main area code for most of Oakland County?|248|313|586|810
+loc|2|What is the highest natural point in Michigan?|Mount Arvon|Mount Curwood|Sleeping Bear Dune|Porcupine Mountain
+loc|1|Which Michigan city is known as "Cereal City"?|Battle Creek|Kalamazoo|Grand Rapids|Flint
+loc|1|Which Michigan city calls itself the "Cherry Capital of the World"?|Traverse City|Holland|Petoskey|Frankenmuth
+loc|2|Which U.S. president grew up in Grand Rapids?|Gerald Ford|Richard Nixon|Jimmy Carter|Herbert Hoover
+loc|2|Bell's Brewery, maker of Two Hearted IPA, started in which Michigan city?|Kalamazoo|Grand Rapids|Traverse City|Detroit
+loc|1|Which Detroit-born soft drink is a bold, barrel-aged ginger ale?|Vernors|Faygo|Canada Dry|Schweppes
+loc|1|Detroit-style pizza is famous for being which shape?|Rectangular|Round and thin|Folded|Triangular
+loc|2|The Soo Locks let ships travel between Lake Superior and which lake?|Lake Huron|Lake Michigan|Lake Erie|Lake Ontario
+loc|2|Which city, founded in 1668, is considered Michigan's oldest?|Sault Ste. Marie|Detroit|Mackinaw City|Monroe
+loc|2|Which Canadian city lies directly SOUTH of downtown Detroit across the river?|Windsor|London|Sarnia|Toronto
+loc|2|The Ambassador Bridge connects Detroit with which city?|Windsor, Ontario|Sarnia, Ontario|Toledo, Ohio|Port Huron
+loc|2|In which Great Lake did the Edmund Fitzgerald sink in 1975?|Lake Superior|Lake Michigan|Lake Huron|Lake Erie
+loc|1|Which Detroit team has won 11 Stanley Cups?|Red Wings|Pistons|Tigers|Lions
+loc|2|How many World Series titles have the Detroit Tigers won?|4|2|3|5
+loc|2|In which year did the "Goin' to Work" Detroit Pistons win the NBA title?|2004|1999|2008|1995
+loc|1|Since 1934, the Detroit Lions have traditionally played on which holiday?|Thanksgiving|Christmas|Fourth of July|Labor Day
+loc|2|The Henry Ford museum, home of the Rosa Parks bus, is in which city?|Dearborn|Detroit|Highland Park|Flint
+loc|2|Where did Ford start its moving assembly line in 1913?|Highland Park|Dearborn|Flint|Lansing
+loc|2|Kensington Metropark is next to which Oakland County community?|Milford|Oxford|Troy|Pontiac
+loc|1|Which university is in Ann Arbor?|University of Michigan|Michigan State University|Wayne State University|Oakland University
+loc|1|What nickname do people from Michigan's Upper Peninsula go by?|Yoopers|Trolls|Mitteners|Lakers
+loc|1|Michigan's Lower Peninsula is famously shaped like what?|A mitten|A boot|A pan handle|A glove with two fingers
+loc|3|What is Michigan's state gem?|Isle Royale greenstone|Petoskey stone|Lake Superior agate|Copper
+loc|2|Pictured Rocks National Lakeshore lines which Great Lake?|Lake Superior|Lake Michigan|Lake Huron|Lake Erie
+loc|2|Sleeping Bear Dunes National Lakeshore lines which Great Lake?|Lake Michigan|Lake Superior|Lake Huron|Lake Erie
+loc|3|Which city had the largest population in Oakland County in the 2020 Census?|Troy|Farmington Hills|Southfield|Pontiac
+loc|2|Which Michigan city earned the nickname "Beer City USA" from national online polls?|Grand Rapids|Kalamazoo|Detroit|Traverse City
+loc|2|Which Detroit beer was advertised as "fire-brewed"?|Stroh's|Pabst|Goebel|Schlitz
+loc|3|Michigan's official state soil is named after which county?|Kalkaska|Oakland|Kent|Wayne
+loc|2|In which city was Faygo pop founded?|Detroit|Flint|Grand Rapids|Saginaw
+loc|2|What are Michigan's two big nicknames?|Great Lakes State and Wolverine State|Mitten State and Motor State|Lake State and Pine State|Peninsula State and Cherry State
+loc|2|Which body of water separates Michigan's two peninsulas?|Straits of Mackinac|Saginaw Bay|Detroit River|St. Clair River

@@ -1,0 +1,55 @@
+# Closest number: genre|answer|unit (shown after the number)|question
+his|1912||In what year did the Titanic sink?
+mus|88|keys|How many keys are on a standard piano?
+geo|29032|feet|How tall is Mount Everest, in feet?
+sci|206|bones|How many bones are in the adult human body?
+his|1776||In what year was the Declaration of Independence adopted?
+geo|193|countries|How many countries are members of the United Nations?
+sci|3600|seconds|How many seconds are in one hour?
+spo|20|minutes|How many minutes long is a regulation NHL period?
+his|1989||In what year did the Berlin Wall fall?
+spo|32|teams|How many teams are in the NFL?
+spo|30|teams|How many teams are in Major League Baseball?
+pop|225|squares|How many squares are on a Scrabble board?
+geo|11|time zones|How many time zones does Russia span?
+sci|212|°F|At what temperature in Fahrenheit does water boil at sea level?
+sci|238900|miles|What is the average distance from Earth to the Moon, in miles?
+spo|1967||In what year was the first Super Bowl played?
+spo|15|players|How many players does a rugby union team have on the field?
+tv|236|episodes|How many episodes of Friends were made?
+mov|1977||In what year was the first Star Wars movie released?
+mov|11|Oscars|How many Academy Awards did Titanic (1997) win?
+mus|1977||In what year did Elvis Presley die?
+mus|1964||In what year did the Beatles first appear on The Ed Sullivan Show?
+food|16|ounces|How many fluid ounces are in a U.S. pint?
+beer|12|ounces|How many fluid ounces are in a standard U.S. beer can?
+beer|15.5|gallons|How many gallons are in a standard U.S. half-barrel keg?
+beer|1516||In what year was the Bavarian beer purity law (Reinheitsgebot) issued?
+beer|1759||In what year did Arthur Guinness sign the lease on the St. James's Gate brewery?
+beer|1933||In what year did U.S. Prohibition end?
+sci|32|°F|At what temperature in Fahrenheit does water freeze?
+sci|118|elements|How many elements are on the periodic table?
+spo|26.2|miles|How many miles long is a marathon?
+spo|10|feet|How many feet high is a regulation basketball hoop?
+pop|52|cards|How many cards are in a standard deck, without jokers?
+spo|120|yards|How many yards long is an American football field, including both end zones?
+pop|2007||In what year did Apple release the first iPhone?
+pop|42|dots|How many dots are on a standard pair of dice combined?
+his|1969||In what year did Apollo 11 land on the Moon?
+nat|8|legs|How many legs does an octopus have?
+mov|1939||In what year was The Wizard of Oz released?
+tv|1989||In what year did The Simpsons premiere as a half-hour series?
+geo|7|continents|How many continents are there?
+lit|1984||What year is the title of George Orwell's famous novel?
+loc|1957||In what year did the Mackinac Bridge open?
+loc|1837||In what year did Michigan become a state?
+loc|1908||In what year did Ford introduce the Model T?
+loc|1959||In what year was Motown Records founded?
+loc|1975||In what year did the Pontiac Silverdome open?
+loc|11|Stanley Cups|How many Stanley Cups have the Detroit Red Wings won?
+loc|1701||In what year was Detroit founded?
+loc|5|miles|About how many miles long is the Mackinac Bridge in total?
+loc|4|Great Lakes|How many of the five Great Lakes does Michigan touch?
+loc|1847||In what year did Michigan's capital move from Detroit to Lansing?
+loc|1988||In what year did the Pistons move into The Palace of Auburn Hills?
+loc|1934||In what year did the Lions play their first Thanksgiving Day game?

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GravCap Fair Shot · TV</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/shoot/tv.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <canvas id="field" width="1400" height="860"></canvas>
+  <div class="next-rail" id="nextRail">
+    <canvas id="next" width="220" height="780"></canvas>
+    <div class="next-tag"><b>NEXT</b> <span id="nextIn">—</span></div>
+    <div class="next-name" id="nextName">Hop Yard</div>
+  </div>
+  <header class="tv-top">
+    <img src="/assets/gravcap-logo.png" alt="GravCap Brewing">
+    <div class="tv-brand"><b>GravCap <em>Fair Shot</em></b><span id="where">The Midway · Main Bar · Oxford, Michigan</span></div>
+    <div class="live-pill lobby" id="pill"><i></i> <span>Lanes open</span></div>
+    <div class="tv-scan"><b>Scan the code to play · no app needed</b><span>Point your phone at the TV to aim</span></div>
+    <div class="tv-round"><b id="rndB">Grab a shooter</b><span id="rndS">Up to 24 players at once</span></div>
+    <div class="lap-badge"><svg viewBox="0 0 96 96"><circle class="bg" cx="48" cy="48" r="40"/><circle class="fg" id="scArc" cx="48" cy="48" r="40" style="stroke-dashoffset:251.2"/></svg>
+      <div class="lbl"><strong id="scTxt">–</strong><em>Scene</em></div></div>
+  </header>
+  <aside class="side">
+    <div class="panel standings" style="flex:1"><h3><span id="stTitle">Live scores</span> <small id="stSub"></small></h3><div id="rows"></div>
+      <div class="rest hidden" id="rest"><div class="lbl" id="restLbl"></div><div class="vp"><div class="rows" id="restRows"></div></div></div></div>
+    <div class="panel join">
+      <div class="qrframe"><div class="qr-pad"><img id="qr" alt="Scan to play"></div><p>Scan to play<em>No app needed</em></p></div>
+      <div class="next"><div class="kicker" id="nextK">Your selfie</div><div class="clock" id="clock">Follows you<small>to every GravCap game</small></div><div class="spots" id="spots">24 spots open</div></div>
+    </div>
+  </aside>
+  <div class="moment hidden" id="moment"></div>
+  <div class="podium hidden" id="podium"></div>
+  <footer class="ticker"><div class="mark">Coming up</div><div class="items" id="ticker"><span>Game library:<em>Grand Prix · Fair Shot · Lanes · Quickfire Trivia</em><i></i>Scan the code to shoot</span></div></footer>
+  <div class="conn hidden" id="conn">Reconnecting…</div>
+</div>
+<script type="module" src="/shoot/tv.js"></script>
+</body>
+</html>

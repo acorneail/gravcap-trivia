@@ -1,0 +1,52 @@
+# Decade dash: genre|answer decade start year|event
+his|1960|Humans first walk on the Moon
+his|1910|The Titanic sinks
+his|1980|The Berlin Wall falls
+pop|2000|Apple releases the first iPhone
+mus|1980|MTV launches
+mus|1960|The Woodstock festival
+his|1940|World War II ends
+his|1920|The Wall Street stock market crash
+mus|1950|Elvis releases "Heartbreak Hotel"
+mus|1970|The Beatles break up
+mov|1970|The first Star Wars film hits theaters
+mus|1990|Nirvana releases Nevermind
+pop|2000|Facebook launches
+pop|1990|Netflix is founded
+pop|2000|YouTube launches
+tv|1990|Friends premieres
+tv|2000|Breaking Bad premieres
+his|1900|The Wright brothers' first powered flight
+his|1860|Abraham Lincoln is assassinated
+his|1770|The Declaration of Independence is adopted
+his|1960|The Civil Rights Act becomes law
+sci|1980|The Chernobyl nuclear accident
+pop|1980|Pac-Man arrives in arcades
+pop|1970|The Rubik's Cube is invented
+mus|1970|Sony introduces the Walkman
+spo|1960|The first Super Bowl is played
+beer|1920|U.S. Prohibition begins
+beer|1930|U.S. Prohibition ends
+pop|1950|Disneyland opens in California
+his|1960|President John F. Kennedy is assassinated
+sci|1990|The Hubble Space Telescope launches
+pop|2010|Minecraft is officially released
+pop|2010|Instagram launches
+pop|1990|Pokémon games first come out in Japan
+mov|1990|Jurassic Park hits theaters
+mus|1980|Michael Jackson releases Thriller
+tv|1950|I Love Lucy premieres
+sci|1950|Sputnik becomes the first satellite in orbit
+spo|1980|The U.S. hockey team's "Miracle on Ice"
+loc|1950|The Mackinac Bridge opens
+loc|1950|Berry Gordy founds Motown in Detroit
+loc|1900|Ford introduces the Model T
+loc|1970|The Pontiac Silverdome opens
+loc|1980|The Palace of Auburn Hills opens
+loc|1970|The Edmund Fitzgerald sinks in Lake Superior
+loc|1830|Michigan becomes a state
+loc|1700|Detroit is founded
+loc|1910|Ford launches the moving assembly line in Highland Park
+loc|2000|The Pistons win the NBA title with the "Goin' to Work" team
+loc|1980|Super Bowl XVI is played at the Pontiac Silverdome
+loc|1990|The Pontiac Silverdome hosts World Cup soccer matches

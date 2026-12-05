@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GravCap 8-Ball · TV</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/felt/tv.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <header class="tv-top">
+    <img src="/assets/gravcap-logo.png" alt="GravCap Brewing">
+    <div class="tv-brand"><b>GravCap <em>8-Ball</em></b><span id="where">The Felt · Main Bar · Oxford, Michigan</span></div>
+    <div class="live-pill lobby" id="pill"><i></i> <span>Tables open</span></div>
+    <div class="tv-scan"><b>Scan the code to play · no app needed</b><span>Your phone is the cue</span></div>
+    <div class="tv-round"><b id="rndB">Rack 'em up</b><span id="rndS">Two to a table · up to 12 tables</span></div>
+    <div class="lap-badge"><svg viewBox="0 0 96 96"><circle class="bg" cx="48" cy="48" r="40"/><circle class="fg" id="arc" cx="48" cy="48" r="40" style="stroke-dashoffset:251.2"/></svg>
+      <div class="lbl"><strong id="arcTxt">–</strong><em>Racks</em></div></div>
+  </header>
+  <div class="play"><canvas id="felt" width="1460" height="860"></canvas></div>
+  <div class="center" id="center"></div>
+  <aside class="promo-panel hidden" id="promo" aria-label="GravCap Rewards Club"></aside>
+  <aside class="side">
+    <div class="panel standings" style="flex:1"><h3><span id="stTitle">Points leaders</span> <small id="stSub"></small></h3><div id="rows"></div>
+      <div class="rest hidden" id="rest"><div class="lbl" id="restLbl"></div><div class="vp"><div class="rows" id="restRows"></div></div></div></div>
+    <div class="panel join">
+      <div class="qrframe"><div class="qr-pad"><img id="qr" alt="Scan to play"></div><p>Scan to play<em>No app needed</em></p></div>
+      <div class="next"><div class="kicker" id="nextK">Two to a table</div><div class="clock" id="clock">Most points wins<small>Pots, bank shots, speed and runs all score</small></div><div class="spots" id="spots">24 seats open</div></div>
+    </div>
+  </aside>
+  <footer class="ticker"><div class="mark">Coming up</div><div class="items" id="ticker"><span>Free play only<i></i>Scan the code to play 8-ball · your phone is the cue<i></i>Most points across all tables wins</span></div></footer>
+  <div class="conn hidden" id="conn">Reconnecting…</div>
+</div>
+<script type="module" src="/felt/tv.js"></script>
+</body>
+</html>

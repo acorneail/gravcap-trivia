@@ -1,0 +1,20 @@
+{
+  "name": "gravcap-trivia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8799 --ip 127.0.0.1 --inspector-port 9449",
+    "test": "node --test test/*.test.js",
+    "check-bank": "node scripts/check-bank.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.168.0"
+  },
+  "dependencies": {
+    "uqr": "^0.1.3"
+  },
+  "allowScripts": {
+    "workerd@1.20261123.1": true,
+    "esbuild@0.28.2": true
+  }
+}

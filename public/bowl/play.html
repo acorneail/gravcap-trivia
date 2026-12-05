@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#13241a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>GravCap Lanes</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/bowl/manifest.json">
+<link rel="stylesheet" href="/bowl/play.css">
+</head>
+<body>
+<canvas id="c3d" class="scene hidden"></canvas>
+<div id="hud" class="hidden">
+  <div class="vig"></div>
+  <header class="htop"><img src="/assets/gravcap-logo.png" alt="GravCap"><div class="brand"><b>GravCap <em>Lanes</em></b><span>The Alley</span></div><div class="live"><i></i> Live</div></header>
+  <section class="player"><div class="face" id="hFace"></div><div class="meta"><div class="who" id="hName"></div><div class="mychip"><s></s> Your color</div></div>
+    <div class="scorebox"><em>Score</em><b id="hScore">0</b><div class="fr" id="hFr">Frame 1 · 1st ball</div></div></section>
+  <div class="rankline" id="rank">Your selfie follows you to every GravCap game</div>
+  <div class="frames" id="frames"></div>
+  <div class="big hidden" id="big"></div>
+  <div class="banner hidden" id="banner"></div>
+  <div class="aimhint" id="aimhint"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="1" width="8" height="14" rx="2" fill="none" stroke="#fae4b6" stroke-width="1.6" transform="rotate(-14 8 8)"/></svg><span id="aimTxt">Turn the phone <b>left or right</b> to aim</span><span class="aimbar"><i id="aimDot"></i></span><span class="clk" id="shot"></span></div>
+  <div class="controls">
+    <div class="hold speed" id="bSpeed"><div class="meter"><svg viewBox="0 0 150 150"><circle class="trk" cx="75" cy="75" r="68"/><circle class="zone" cx="75" cy="75" r="68"/><circle class="val" id="mSpeed" cx="75" cy="75" r="68"/></svg>
+      <div class="bt"><div><b>SPEED</b><em id="tSpeed">Hold</em></div></div></div><div class="cap">Hold · release to roll</div></div>
+    <div class="hold spin" id="bSpin"><div class="meter"><svg viewBox="0 0 150 150"><circle class="trk" cx="75" cy="75" r="68"/><circle class="val" id="mSpin" cx="75" cy="75" r="68"/></svg>
+      <div class="bt"><div><b>SPIN</b><em id="tSpin">Straight</em></div></div></div><div class="cap">Hold for hook<button class="dir" id="dir" type="button">L ⇄ R</button></div></div>
+  </div>
+</div>
+<div class="ui" id="ui"><div class="wait"><img class="logo-lg" src="/assets/gravcap-logo.png" alt=""><h2>Setting up the lanes…</h2></div></div>
+<input type="file" id="file" accept="image/*" capture="user" hidden>
+<div class="conn hidden" id="conn">Reconnecting…</div>
+<script type="module" src="/bowl/phone.js"></script>
+</body>
+</html>

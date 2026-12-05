@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#13241a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>GravCap 8-Ball</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/felt/manifest.json">
+<link rel="stylesheet" href="/felt/play.css">
+</head>
+<body>
+<canvas id="c3d" class="scene hidden"></canvas>
+<div id="hud" class="hidden">
+  <div class="vig"></div>
+  <header class="htop"><img src="/assets/gravcap-logo.png" alt="GravCap"><div class="brand"><b>GravCap <em>8-Ball</em></b><span>The Felt</span></div><div class="live"><i></i> Live</div></header>
+  <section class="player"><div class="face" id="hFace"></div><div class="meta"><div class="who" id="hName"></div><div class="mychip" id="hChip"></div></div>
+    <div class="scorebox"><em>Points</em><b id="hScore">0</b><div class="fr" id="hFr"></div></div></section>
+  <div class="rankline" id="rank"></div>
+  <div class="hintline"><span id="hint"></span><span class="sclk" id="clk"></span></div>
+  <div class="big hidden" id="big"></div>
+  <div class="banner hidden" id="banner"></div>
+  <div class="pocks hidden" id="pocks"><em>Call the 8-ball pocket</em></div>
+  <div class="controls" id="controls">
+    <div class="english"><div class="cap">English</div><div class="eball" id="eball"><i id="edot"></i></div><div class="sub">Drag · double-tap resets</div></div>
+    <div class="pad" id="pad"><div class="cap">Power</div><div class="pbar"><i id="pbar"></i></div><div class="ptxt" id="ptxt">Pull back</div><div class="sub">Drag down, let go to shoot</div></div>
+  </div>
+</div>
+<div class="ui" id="ui"><div class="wait"><img class="logo-lg" src="/assets/gravcap-logo.png" alt=""><h2>Setting up the tables…</h2></div></div>
+<input type="file" id="file" accept="image/*" capture="user" hidden>
+<div class="conn hidden" id="conn">Reconnecting…</div>
+<script type="module" src="/felt/phone.js"></script>
+</body>
+</html>

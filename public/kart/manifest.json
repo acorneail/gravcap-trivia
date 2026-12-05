@@ -1,0 +1,12 @@
+{
+  "name": "GravCap Grand Prix",
+  "short_name": "Grand Prix",
+  "start_url": "/kart/play",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b160f",
+  "theme_color": "#13241a",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}

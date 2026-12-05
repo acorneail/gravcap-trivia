@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#13241a">
+<title>GravCap Card Night</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/cards/manifest.json">
+<link rel="stylesheet" href="/cards/play.css">
+</head>
+<body>
+<div class="phone">
+  <div class="top">
+    <img src="/assets/gravcap-logo.png" alt="GravCap Brewing">
+    <div class="ttl"><b>GravCap <em id="gname">Card Night</em></b><span id="sub">Free play</span></div>
+    <div class="timer hidden" id="timer"><svg viewBox="0 0 58 58"><circle class="bg" cx="29" cy="29" r="24"/><circle class="fg" id="tArc" cx="29" cy="29" r="24" style="stroke-dashoffset:0"/></svg>
+      <div class="lbl"><strong id="tTxt">0:20</strong></div></div>
+    <div class="dog" id="dog" aria-hidden="true"><img src="/cards/dealer-dog.jpg" alt=""></div>
+  </div>
+  <div class="bubble hidden" id="bubble" role="status" aria-live="polite"></div>
+  <div id="view"></div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<input type="file" id="cam" accept="image/*" capture="user" hidden>
+<script type="module" src="/cards/play.js"></script>
+</body>
+</html>

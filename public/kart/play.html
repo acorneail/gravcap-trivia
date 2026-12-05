@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#13241a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>GravCap Grand Prix</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/kart/manifest.json">
+<link rel="stylesheet" href="/kart/play.css">
+</head>
+<body>
+<canvas id="c3d" class="scene hidden"></canvas>
+<div id="hud" class="hidden">
+  <div class="vig"></div>
+  <header class="hud">
+    <img class="logo" src="/assets/gravcap-logo.png" alt="GravCap">
+    <div class="who"><img class="av" id="hudAv" alt=""><b id="hudName"></b></div>
+    <div class="pill" id="hudPill">P1 · Lap 1/3</div>
+    <div class="speed"><b id="spd">0</b><em>km/h</em></div>
+  </header>
+  <div class="mapcard"><div class="kicker">Gravel Pit Circuit</div><canvas class="minimap" id="mini" width="296" height="164"></canvas></div>
+  <div class="tilt" id="tilt"><div class="tilt-kicker">Tilt the phone</div><div class="tilt-grid">
+    <span class="sp"></span><div class="cell" id="tGas"><i class="arr">▲</i><b>Gas</b><em>tilt forward</em></div><span class="sp"></span>
+    <div class="cell" id="tL"><i class="arr">◀</i><b>Steer</b><em>tilt left</em></div>
+    <div class="phone-ico" aria-hidden="true"><svg viewBox="0 0 40 28" width="30" height="22"><rect x="1" y="2" width="38" height="24" rx="4" fill="none" stroke="#f0a92c" stroke-width="2"/></svg></div>
+    <div class="cell" id="tR"><i class="arr">▶</i><b>Steer</b><em>tilt right</em></div>
+    <span class="sp"></span><div class="cell" id="tBrk"><i class="arr">▼</i><b>Brake</b><em>tilt back</em></div><span class="sp"></span>
+  </div></div>
+  <div class="drv"><img class="dav" id="drvAv" alt=""><div><em>Driver</em><b id="drvName"></b></div></div>
+  <div class="big" id="big"></div>
+  <div class="banner hidden" id="banner"></div>
+  <div class="turn hidden" id="turn">Turn your phone sideways and hold it like a steering wheel</div>
+</div>
+<div class="ui" id="ui"><div class="wait"><img class="logo-lg" src="/assets/gravcap-logo.png" alt=""><h2>Warming up the engines…</h2></div></div>
+<input type="file" id="file" accept="image/*" capture="user" hidden>
+<div class="conn hidden" id="conn">Reconnecting…</div>
+<script type="module" src="/kart/phone.js"></script>
+</body>
+</html>

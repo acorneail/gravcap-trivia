@@ -1,0 +1,26 @@
+# Top of the List: genre|R (ranked, top answer worth most) or U (any order, equal points)|prompt|answers separated by ; with aliases after = separated by ,
+geo|R|The Great Lakes, biggest to smallest by surface area|Superior;Huron;Michigan;Erie;Ontario
+geo|R|The five largest U.S. states by area|Alaska;Texas;California;Montana;New Mexico
+geo|R|The five most populous U.S. states (2020 Census)|California;Texas;Florida;New York;Pennsylvania
+sci|R|The first five planets from the Sun|Mercury;Venus;Earth;Mars;Jupiter
+sci|R|The five largest planets in our solar system|Jupiter;Saturn;Uranus;Neptune;Earth
+geo|R|The five oceans, largest to smallest|Pacific;Atlantic;Indian;Southern=antarctic;Arctic
+geo|R|The five largest continents by area|Asia;Africa;North America;South America;Antarctica
+his|R|The first five U.S. presidents, in order|George Washington=washington;John Adams=adams;Thomas Jefferson=jefferson;James Madison=madison;James Monroe=monroe
+sci|R|Colors of the rainbow, in order (first six)|Red;Orange;Yellow;Green;Blue;Indigo
+sci|R|The noble gases by atomic number (first five)|Helium;Neon;Argon;Krypton;Xenon
+geo|R|The world's five tallest mountains|Mount Everest=everest;K2;Kangchenjunga=kanchenjunga;Lhotse;Makalu
+spo|U|NHL's "Original Six" teams|Detroit Red Wings=red wings,detroit;Montreal Canadiens=canadiens,montreal,habs;Toronto Maple Leafs=maple leafs,leafs,toronto;Boston Bruins=bruins,boston;Chicago Blackhawks=blackhawks,black hawks,chicago;New York Rangers=rangers,new york
+mus|U|The four Beatles|John Lennon=john,lennon;Paul McCartney=paul,mccartney;George Harrison=george,harrison;Ringo Starr=ringo,starr
+lit|U|The four Hogwarts houses|Gryffindor;Hufflepuff;Ravenclaw;Slytherin
+beer|U|The four core ingredients of beer|Water;Malt=barley,malted barley,grain;Hops=hop;Yeast
+pop|U|The four Teenage Mutant Ninja Turtles|Leonardo=leo;Michelangelo=mikey;Donatello=donnie;Raphael=raph
+tv|U|The six main friends on Friends|Rachel;Ross;Monica;Chandler;Joey;Phoebe
+mov|U|Dorothy's three companions on the yellow brick road|Scarecrow;Tin Man=tin woodman,tinman;Cowardly Lion=lion
+loc|R|Michigan's five largest cities (2020 Census)|Detroit;Grand Rapids;Warren;Sterling Heights;Ann Arbor
+loc|U|Detroit's four major pro teams (NFL, MLB, NBA, NHL)|Lions;Tigers;Pistons;Red Wings=redwings,wings
+loc|U|The four Great Lakes that touch Michigan|Superior;Michigan;Huron;Erie
+food|U|The three ingredients in a classic margarita|Tequila;Lime juice=lime;Orange liqueur=triple sec,cointreau,orange
+pop|U|The four suits in a standard deck of cards|Hearts=heart;Diamonds=diamond;Clubs=club;Spades=spade
+nat|U|The big cats that can roar|Lion;Tiger;Leopard;Jaguar
+spo|U|The four tennis Grand Slam tournaments|Australian Open=australian;French Open=french,roland garros;Wimbledon;US Open=us

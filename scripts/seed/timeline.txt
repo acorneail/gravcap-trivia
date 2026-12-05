@@ -1,0 +1,23 @@
+# Timeline: genre|prompt|item@year;item@year;item@year;item@year   (shown shuffled, players put oldest first)
+his|Put these in order, oldest first|Declaration of Independence@1776;Civil War begins@1861;Wright brothers' first flight@1903;Moon landing@1969
+sci|Put these inventions in order, oldest first|Telephone patented@1876;Ford Model T@1908;World Wide Web proposed@1989;First iPhone@2007
+mov|Put these movies in release order|The Wizard of Oz@1939;Star Wars@1977;Jurassic Park@1993;Avatar@2009
+mus|Put these albums in release order|Elvis's "Heartbreak Hotel" single@1956;Abbey Road@1969;Thriller@1982;Nevermind@1991
+tv|Put these TV premieres in order|I Love Lucy@1951;Cheers@1982;Friends@1994;The Office (U.S.)@2005
+pop|Put these video games in release order|Pong@1972;Pac-Man@1980;Super Mario Bros.@1985;Minecraft@2011
+loc|Put these Michigan moments in order|Detroit founded@1701;Michigan statehood@1837;Ford Model T@1908;Mackinac Bridge opens@1957
+loc|Put these Detroit-area moments in order|Motown founded@1959;Silverdome opens@1975;The Palace of Auburn Hills opens@1988;Pistons win "Goin' to Work" title@2004
+sci|Put these discoveries in order|Gutenberg's printing press@1440;Edison's practical light bulb@1879;Penicillin discovered@1928;First Moon landing@1969
+his|Put these in order, oldest first|Great Pyramid of Giza built@-2560;Roman Empire begins@-27;Magna Carta@1215;Columbus reaches the Americas@1492
+sci|Put these space milestones in order|Sputnik launches@1957;Apollo 11 Moon landing@1969;First Space Shuttle launch@1981;First crew on the International Space Station@2000
+pop|Put these social media launches in order|Facebook@2004;YouTube@2005;Twitter@2006;Instagram@2010
+his|Put these presidents in order of taking office|George Washington@1789;Abraham Lincoln@1861;Franklin D. Roosevelt@1933;John F. Kennedy@1961
+beer|Put these beer milestones in order|Bavarian beer purity law@1516;Guinness brewery lease signed@1759;U.S. Prohibition begins@1920;U.S. Prohibition ends@1933
+mov|Put these Disney animated films in order|Snow White and the Seven Dwarfs@1937;Cinderella@1950;The Little Mermaid@1989;Frozen@2013
+mov|Put these Pixar films in order|Toy Story@1995;Finding Nemo@2003;Up@2009;Coco@2017
+his|Put these wars in order of when they began|American Revolutionary War@1775;War of 1812@1812;U.S. Civil War@1861;World War I@1914
+spo|Put these sports firsts in order|First modern Olympics@1896;First FIFA World Cup@1930;First Super Bowl@1967;"Miracle on Ice"@1980
+sci|Put these phone milestones in order|Telephone patented@1876;First handheld cell phone call@1973;First text message@1992;First iPhone@2007
+mus|Put these music formats in order of introduction|Vinyl LP@1948;Cassette tape@1963;Compact disc@1982;iPod@2001
+loc|Put these Detroit sports titles in order|Tigers win the World Series@1968;Pistons' first NBA title@1989;Red Wings win the Stanley Cup@1997;Pistons win the NBA title@2004
+food|Put these food and drink firsts in order|Coca-Cola invented@1886;Sliced bread sold@1928;First McDonald's@1940;Starbucks opens in Seattle@1971

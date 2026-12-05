@@ -1,0 +1,12 @@
+{
+  "name": "GravCap Lanes",
+  "short_name": "Lanes",
+  "start_url": "/bowl/play",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0b160f",
+  "theme_color": "#13241a",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}

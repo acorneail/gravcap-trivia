@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GravCap Saloon · TV</title>
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/saloon/tv.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <header class="tv-top">
+    <img src="/assets/gravcap-logo.png" alt="GravCap Brewing">
+    <div class="tv-brand"><b>GravCap <em>Saloon</em></b><span id="where">Quickfire Blackjack · Oxford</span></div>
+    <div class="live-pill" id="pill"><i></i> <span>Live</span></div>
+    <div class="tv-scan"><b>Scan the code to sit</b><span id="scanSub">Your cards stay on your phone</span></div>
+    <div class="tv-round"><b id="rndB">Saloon open</b><span id="rndS">Up to 24 at one table</span></div>
+    <div class="lap-badge"><svg viewBox="0 0 96 96"><circle class="bg" cx="48" cy="48" r="40"/><circle class="fg" id="arc" cx="48" cy="48" r="40" style="stroke-dashoffset:251.2"/></svg>
+      <div class="lbl"><strong id="clkTxt">–</strong><em id="clkLbl">Start</em></div></div>
+  </header>
+
+  <div class="play qf" id="tablePlay">
+    <div class="table-room">
+      <div class="dealer-ph size-5-slot" id="slotPh"></div>
+      <div class="saloon-table size-5" id="table">
+        <div class="felt">
+          <img class="felt-logo" src="/assets/gravcap-logo.png" alt="">
+          <div class="plaque">The Dealer</div>
+          <div class="felt-mid" id="feltMid"></div>
+        </div>
+        <div id="stools"></div>
+      </div>
+    </div>
+    <aside class="side">
+      <div class="panel standings"><h3><span id="stTitle">Chip leaders</span> <small id="stSub">free play chips</small></h3><div id="rows"></div></div>
+      <div class="panel join">
+        <div class="qrframe"><div class="qr-pad"><img id="qr" alt="Scan to sit"></div><p>Scan to sit<em>No app needed</em></p></div>
+        <div class="next"><div class="kicker" id="nextK">Main bar · drop in</div><div class="clock" id="nextC">The table grows as you join<small>Late joiners sit the next hand</small></div><div class="spots">Free play chips only</div></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="play winner-play hidden" id="winPlay">
+    <div class="champ-poster has-slot" id="champ"></div>
+    <div class="winner-side">
+      <div class="panel standings"><h3>Final standings <small id="finSub">after 8 hands · free play</small></h3><div id="finRows"></div></div>
+      <div class="panel join">
+        <div class="qrframe"><div class="qr-pad"><img id="qr2" alt="Scan to sit"></div><p>Scan to sit<em>No app needed</em></p></div>
+        <div class="next"><div class="kicker">Next game</div><div class="clock" id="finNext">A new Saloon starts soon<small>The table starts small again · fresh 1,000-chip stacks</small></div><div class="spots">Free play chips only</div></div>
+      </div>
+    </div>
+    <aside class="promo-panel" id="promo" aria-label="GravCap Rewards Club"></aside>
+  </div>
+
+  <div class="dealer-slot floating" id="dealerSlot"></div>
+  <footer class="ticker"><div class="mark">Coming up</div><div class="items" id="ticker">Free play only — saloon chips have no cash value<i></i>Scan the code to sit · one table, one dealer<i></i>Chip leader after 8 hands is Saloon Champion</div></footer>
+  <div class="conn hidden" id="conn">Reconnecting…</div>
+</div>
+<button type="button" id="sndGate" class="tv-snd" hidden>
+  <b>Click to start sound</b>
+  <span>Click anywhere on this screen once. The dealer talks on this TV.</span>
+</button>
+<script type="module" src="/saloon/tv.js"></script>
+</body>
+</html>

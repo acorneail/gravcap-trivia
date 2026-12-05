@@ -1,0 +1,10 @@
+{
+  "name": "GravCap 8-Ball",
+  "short_name": "8-Ball",
+  "start_url": "/felt/play",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b160f",
+  "theme_color": "#13241a",
+  "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+}
